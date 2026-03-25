@@ -13,10 +13,10 @@ const About = () => {
         <h2 className="text-3xl md:text-4xl font-bold text-foreground mb-10">
           About Me
         </h2>
-        <div className="flex flex-col md:flex-row gap-10 md:gap-14 items-center md:items-start">
+        <div className="flex flex-col md:flex-row gap-10 md:gap-14 items-stretch">
           {/* Photo Column */}
-          <div className="flex-shrink-0">
-            <div className="w-48 h-48 md:w-56 md:h-56 rounded-full border-4 border-primary/20 overflow-hidden shadow-lg">
+          <div className="flex-shrink-0 md:w-72">
+            <div className="h-full rounded-xl overflow-hidden border border-border shadow-lg">
               <img
                 src={profilePhoto}
                 alt="Professional portrait"
