@@ -1,5 +1,5 @@
 import { Button } from "@/components/ui/button";
-import { Download, ArrowRight } from "lucide-react";
+import { Download, ArrowRight, Quote } from "lucide-react";
 
 const Hero = () => {
   const handleDownloadCV = () => {
@@ -17,23 +17,41 @@ const Hero = () => {
     <section className="section-padding min-h-[90vh] flex items-center">
       <div className="container mx-auto max-w-3xl text-center">
         <p className="text-primary font-semibold tracking-wide uppercase text-sm mb-4 animate-fade-up">
-          Aspiring Product Manager
+          Aspiring Technical Product Manager
         </p>
         <h1
           className="text-4xl md:text-5xl lg:text-6xl font-extrabold text-foreground leading-[1.08] mb-6 animate-fade-up"
           style={{ animationDelay: "0.1s" }}
         >
-          Bridging the Gap between{" "}
-          <span className="text-primary">User Needs</span> and{" "}
-          <span className="text-primary">Business Goals</span>.
+          Execution is Everything.{" "}
+          <span className="text-primary">Bridging User Needs</span> and{" "}
+          <span className="text-primary">Technical Reality</span>.
         </h1>
         <p
-          className="text-lg text-muted-foreground max-w-xl mx-auto mb-10 animate-fade-up leading-relaxed"
+          className="text-lg text-muted-foreground max-w-xl mx-auto mb-8 animate-fade-up leading-relaxed"
           style={{ animationDelay: "0.2s" }}
         >
-          Transitioning into Product Management with a passion for turning
-          complex problems into elegant, user-centered solutions.
+          Transitioning from 7+ years of high-stakes incident management into
+          Product Management — bringing user empathy, analytical rigor, and a
+          bias for action.
         </p>
+
+        {/* John Doerr Quote */}
+        <div
+          className="mb-10 animate-fade-up"
+          style={{ animationDelay: "0.25s" }}
+        >
+          <div className="inline-flex items-start gap-3 bg-muted/50 rounded-xl px-6 py-4 border border-border">
+            <Quote size={20} className="text-primary/40 shrink-0 mt-0.5" />
+            <div className="text-left">
+              <p className="text-foreground font-semibold italic leading-snug">
+                "Ideas are easy. Execution is everything."
+              </p>
+              <p className="text-muted-foreground text-sm mt-1">— John Doerr</p>
+            </div>
+          </div>
+        </div>
+
         <div
           className="flex flex-wrap justify-center gap-4 animate-fade-up"
           style={{ animationDelay: "0.3s" }}

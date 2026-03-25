@@ -1,6 +1,7 @@
 import Navbar from "@/components/Navbar";
 import Hero from "@/components/Hero";
 import About from "@/components/About";
+import PMTransition from "@/components/PMTransition";
 import Projects from "@/components/Projects";
 import Prototypes from "@/components/Prototypes";
 import Certifications from "@/components/Certifications";
@@ -11,6 +12,7 @@ const Index = () => (
     <Navbar />
     <Hero />
     <About />
+    <PMTransition />
     <Projects />
     <Prototypes />
     <Certifications />
