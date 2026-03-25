@@ -1,11 +1,11 @@
 import { useState, useEffect } from "react";
-import { Menu, X } from "lucide-react";
+import { Menu, X, Download } from "lucide-react";
+import { Button } from "@/components/ui/button";
 
 const navLinks = [
-  { label: "About", href: "#about" },
-  { label: "Certifications", href: "#certifications" },
   { label: "Projects", href: "#projects" },
   { label: "Prototypes", href: "#prototypes" },
+  { label: "About Me", href: "#about" },
   { label: "Contact", href: "#contact" },
 ];
 
@@ -19,6 +19,13 @@ const Navbar = () => {
     return () => window.removeEventListener("scroll", onScroll);
   }, []);
 
+  const handleDownloadCV = () => {
+    const link = document.createElement("a");
+    link.href = "/resume.pdf";
+    link.download = "Shinil_Joshua_Resume.pdf";
+    link.click();
+  };
+
   return (
     <nav
       className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
@@ -30,7 +37,6 @@ const Navbar = () => {
           Shinil Joshua
         </a>
 
-        {/* Desktop */}
         <div className="hidden md:flex items-center gap-8">
           {navLinks.map((link) => (
             <a
@@ -41,9 +47,11 @@ const Navbar = () => {
               {link.label}
             </a>
           ))}
+          <Button variant="hero" size="sm" onClick={handleDownloadCV}>
+            <Download size={14} className="mr-1" /> Download CV
+          </Button>
         </div>
 
-        {/* Mobile toggle */}
         <button
           className="md:hidden text-foreground"
           onClick={() => setOpen(!open)}
@@ -53,7 +61,6 @@ const Navbar = () => {
         </button>
       </div>
 
-      {/* Mobile menu */}
       {open && (
         <div className="md:hidden bg-background border-b border-border px-6 pb-4 space-y-3">
           {navLinks.map((link) => (
@@ -66,6 +73,9 @@ const Navbar = () => {
               {link.label}
             </a>
           ))}
+          <Button variant="hero" size="sm" onClick={handleDownloadCV} className="w-full mt-2">
+            <Download size={14} className="mr-1" /> Download CV
+          </Button>
         </div>
       )}
     </nav>

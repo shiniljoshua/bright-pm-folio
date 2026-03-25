@@ -1,5 +1,4 @@
 import { useScrollFadeIn } from "@/hooks/useScrollFadeIn";
-import { Quote } from "lucide-react";
 
 const About = () => {
   const { ref, isVisible } = useScrollFadeIn();
@@ -10,38 +9,21 @@ const About = () => {
         ref={ref}
         className={`container mx-auto max-w-3xl transition-all duration-700 ${isVisible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-6"}`}
       >
-        {/* Quote */}
-        <div className="mb-16 text-center">
-          <Quote size={32} className="text-primary/30 mx-auto mb-4" />
-          <blockquote className="text-2xl md:text-3xl font-bold text-foreground leading-snug italic">
-            "Ideas are easy. Execution is everything."
-          </blockquote>
-          <p className="text-muted-foreground mt-3 text-sm font-medium">— John Doerr</p>
-        </div>
-
-        {/* My Story */}
-        <h2 className="text-3xl md:text-4xl font-bold text-foreground mb-8">
-          My Story
+        <h2 className="text-3xl md:text-4xl font-bold text-foreground mb-10">
+          About Me
         </h2>
-        <div className="space-y-5 text-muted-foreground text-lg leading-relaxed">
+        <div className="space-y-6 text-muted-foreground text-lg leading-relaxed">
           <p>
-            I'm a problem-solver at heart, transitioning into Product Management
-            with a deep curiosity for how people interact with technology. My
-            mindset is shaped by the belief that great products emerge from
-            relentless customer empathy, data-driven decisions, and disciplined
-            execution.
+            I'm a problem solver who likes working at the intersection of users and systems.
           </p>
           <p>
-            I approach every challenge with a first-principles mindset — breaking
-            down complex problems into clear, prioritized roadmaps. Whether it's
-            mapping user journeys, running discovery interviews, or aligning
-            stakeholders around a shared vision, I thrive in the space where
-            strategy meets action.
+            I started with a B.Tech in Computer Science from Government Engineering College, Thrissur, and spent the first few years in production support and incident management. Managing live systems taught me one simple thing. When something breaks, it directly impacts the user. That's where I learned to think in terms of impact, priorities, and root causes.
           </p>
           <p>
-            When I'm not deep in product thinking, I'm exploring prototyping
-            tools, writing about product craft, and learning from the best in the
-            field.
+            Over time, this shifted how I looked at problems. I moved from fixing issues to understanding why they happen and how to prevent them. That naturally led me into Product Management.
+          </p>
+          <p>
+            Today, I focus on understanding users, breaking down problems, and making clear, data driven decisions. My goal is simple. Build products that are reliable, useful, and actually solve real problems.
           </p>
         </div>
       </div>
