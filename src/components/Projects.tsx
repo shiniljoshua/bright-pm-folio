@@ -1,28 +1,25 @@
 import { useScrollFadeIn } from "@/hooks/useScrollFadeIn";
-import { ExternalLink } from "lucide-react";
+import { ArrowRight } from "lucide-react";
 import { Button } from "@/components/ui/button";
 
 const projects = [
   {
     title: "FinFlow Dashboard",
-    description: "Led the redesign of a fintech analytics dashboard used by 50K+ users, improving task completion rate by 34%.",
+    problem: "Users struggled with fragmented analytics across multiple tools.",
+    solution: "Designed a unified fintech dashboard improving task completion by 34%.",
     industry: "Fintech",
-    badgeColor: "bg-emerald-50 text-emerald-700",
-    image: "/images/project-fintech.jpg",
   },
   {
     title: "ShopEase Mobile App",
-    description: "Drove 0→1 development of a mobile commerce app, reaching 100K downloads within 3 months of launch.",
+    problem: "High cart abandonment due to a complex checkout experience.",
+    solution: "Built a 2-step checkout flow, driving 100K downloads in 3 months.",
     industry: "E-Commerce",
-    badgeColor: "bg-amber-50 text-amber-700",
-    image: "/images/project-ecommerce.jpg",
   },
   {
     title: "HealthTrack Platform",
-    description: "Managed a cross-functional team to build a patient engagement platform adopted by 12 healthcare providers.",
+    problem: "Healthcare providers lacked a centralized patient engagement tool.",
+    solution: "Led a cross-functional team to deliver a platform adopted by 12 providers.",
     industry: "Healthcare",
-    badgeColor: "bg-sky-50 text-sky-700",
-    image: "/images/project-health.jpg",
   },
 ];
 
@@ -39,27 +36,29 @@ const Projects = () => {
           Project Gallery
         </h2>
         <p className="text-muted-foreground text-center mb-12 max-w-lg mx-auto">
-          A selection of products I've shaped, from discovery through delivery.
+          A selection of products I've shaped — from discovery through delivery.
         </p>
 
         <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
           {projects.map((project) => (
-            <div key={project.title} className="card-portfolio p-0 overflow-hidden group">
-              <div className="aspect-[4/3] overflow-hidden">
-                <img
-                  src={project.image}
-                  alt={project.title}
-                  className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
-                  loading="lazy"
-                />
-              </div>
-              <div className="p-6">
-                <span className={`inline-block text-xs font-semibold px-2.5 py-1 rounded-full mb-3 ${project.badgeColor}`}>
+            <div key={project.title} className="card-portfolio flex flex-col justify-between">
+              <div>
+                <span className="inline-block text-xs font-semibold px-2.5 py-1 rounded-full mb-4 bg-primary/10 text-primary">
                   {project.industry}
                 </span>
-                <h3 className="text-lg font-bold text-foreground mb-2 font-body">{project.title}</h3>
-                <p className="text-sm text-muted-foreground leading-relaxed">{project.description}</p>
+                <h3 className="text-lg font-bold text-foreground mb-3">{project.title}</h3>
+                <div className="space-y-2 mb-6">
+                  <p className="text-sm text-muted-foreground">
+                    <span className="font-semibold text-foreground">Problem:</span> {project.problem}
+                  </p>
+                  <p className="text-sm text-muted-foreground">
+                    <span className="font-semibold text-foreground">Solution:</span> {project.solution}
+                  </p>
+                </div>
               </div>
+              <Button variant="hero-outline" size="sm" className="w-full">
+                View Case Study <ArrowRight size={14} className="ml-1" />
+              </Button>
             </div>
           ))}
         </div>
