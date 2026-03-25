@@ -27,7 +27,7 @@ const Navbar = () => {
     >
       <div className="container mx-auto max-w-5xl flex items-center justify-between h-16 px-6">
         <a href="#" className="text-lg font-bold text-foreground font-body tracking-tight">
-          PM<span className="text-primary">.</span>
+          Shinil Joshua
         </a>
 
         {/* Desktop */}
