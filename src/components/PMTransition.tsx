@@ -39,7 +39,7 @@ const PMTransition = () => {
         <h2 className="text-3xl md:text-4xl font-bold text-foreground mb-4 text-center">
           My PM Transition
         </h2>
-        <p className="text-muted-foreground text-center mb-14 max-w-lg mx-auto">
+        <p className="text-muted-foreground text-center mb-14 max-w-2xl mx-auto">
           From firefighting production incidents to building products users love.
         </p>
 
