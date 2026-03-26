@@ -30,7 +30,7 @@ const Hero = () => {
           className="text-lg text-muted-foreground max-w-xl mx-auto mb-8 animate-fade-up leading-relaxed"
           style={{ animationDelay: "0.2s" }}
         >
-          I have survived 7+ years of live-system fires so I can finally build for the human behind the screen. By blending that operational grit with AI-driven strategy, my simple wish is to create the next generation of products people genuinely trust.
+          7+ years of technical firefighting meets a new mission. By blending operational grit with AI-driven strategy, my simple wish is to build the products people genuinely trust.
         </p>
 
         {/* John Doerr Quote */}
