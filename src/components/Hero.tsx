@@ -1,5 +1,5 @@
 import { Button } from "@/components/ui/button";
-import { Download, ArrowRight, Quote } from "lucide-react";
+import { Download, ArrowRight } from "lucide-react";
 
 const Hero = () => {
   const handleDownloadCV = () => {
