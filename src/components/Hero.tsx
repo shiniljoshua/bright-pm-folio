@@ -23,9 +23,8 @@ const Hero = () => {
           className="text-4xl md:text-5xl lg:text-6xl font-extrabold text-foreground leading-[1.08] mb-6 animate-fade-up"
           style={{ animationDelay: "0.1s" }}
         >
-          Ideas are easy.{" "}
-          <span className="text-primary">I am here for the hard part</span>:{" "}
-          <span className="text-primary">making them real</span>.
+          A simple wish{" "}
+          <span className="text-primary">building products people love</span>
         </h1>
         <p
           className="text-lg text-muted-foreground max-w-xl mx-auto mb-8 animate-fade-up leading-relaxed"
