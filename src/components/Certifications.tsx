@@ -33,6 +33,10 @@ const tools: { name: string; icon: LucideIcon }[] = [
   { name: "Confluence", icon: ListTodo },
   { name: "Trello", icon: CheckSquare },
   { name: "Asana", icon: ListTodo },
+  { name: "Emergent", icon: Rocket },
+  { name: "Replit", icon: Code },
+  { name: "Cursor", icon: MousePointer },
+  { name: "Google Antigravity", icon: Globe },
 ];
 
 const Certifications = () => {
