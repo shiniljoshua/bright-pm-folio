@@ -143,7 +143,7 @@ const Projects = () => {
               </div>
 
               {/* Footer */}
-              <div className="flex flex-wrap gap-1.5 px-5 pb-4 pt-2 border-t border-border/30">
+              <div className="flex flex-wrap gap-1.5 px-4 pb-3 pt-1 border-t border-border/30">
                 {project.buttons.map((btn) => (
                   <Button
                     key={btn}
