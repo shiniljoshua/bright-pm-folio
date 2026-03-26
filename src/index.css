@@ -7,7 +7,7 @@
 @layer base {
   :root {
     --background: 0 0% 100%;
-    --foreground: 215 25% 15%;
+    --foreground: 0 0% 0%;
 
     --card: 210 33% 98%;
     --card-foreground: 215 25% 15%;
