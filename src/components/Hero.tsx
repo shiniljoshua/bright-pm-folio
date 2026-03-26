@@ -1,5 +1,5 @@
 import { Button } from "@/components/ui/button";
-import { Download, ArrowRight, Quote } from "lucide-react";
+import { Download, ArrowRight } from "lucide-react";
 
 const Hero = () => {
   const handleDownloadCV = () => {
@@ -33,26 +33,14 @@ const Hero = () => {
           7+ years of technical firefighting meets a new mission. By blending operational grit with AI-driven strategy, my simple wish is to build the products people genuinely trust.
         </p>
 
-        {/* John Doerr Quote */}
+        {/* Quote */}
         <div
-          className="mb-10 animate-fade-up"
+          className="mb-8 animate-fade-up"
           style={{ animationDelay: "0.25s" }}
         >
-          <div className="relative inline-block max-w-lg">
-            {/* Decorative accent line */}
-            <div className="absolute -left-4 top-0 bottom-0 w-[3px] rounded-full bg-primary/30" />
-            <div className="pl-4">
-              <Quote size={28} className="text-primary/20 mb-2" />
-              <p className="text-xl md:text-2xl font-bold italic text-foreground leading-snug tracking-tight">
-                Ideas are easy.
-                <br />
-                <span className="text-primary">Execution is everything.</span>
-              </p>
-              <p className="text-muted-foreground text-sm mt-3 font-medium tracking-wide uppercase">
-                — John Doerr
-              </p>
-            </div>
-          </div>
+          <p className="text-sm italic text-muted-foreground">
+            "Ideas are easy. Execution is everything." <span className="not-italic font-medium text-primary/70">— John Doerr</span>
+          </p>
         </div>
 
         <div
