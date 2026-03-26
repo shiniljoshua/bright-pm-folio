@@ -25,7 +25,7 @@ const Hero = () => {
           backgroundPosition: "center",
         }}
       />
-      <div className="container mx-auto max-w-3xl text-center">
+      <div className="container mx-auto max-w-3xl text-center relative z-10">
         <p className="text-primary font-semibold tracking-wide uppercase text-sm mb-4 animate-fade-up">
           Aspiring Product Manager
         </p>
