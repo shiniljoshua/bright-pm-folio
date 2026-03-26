@@ -2,7 +2,8 @@ import { useScrollFadeIn } from "@/hooks/useScrollFadeIn";
 import {
   Kanban, PenTool, Lightbulb, Database, BarChart3, Heart,
   Activity, Zap, Eraser, Workflow, Bot, Wrench,
-  Layout, Cloud, ClipboardList, Layers, CheckSquare, ListTodo, type LucideIcon
+  Layout, Cloud, ClipboardList, Layers, CheckSquare, ListTodo,
+  Rocket, Code, MousePointer, Globe, type LucideIcon
 } from "lucide-react";
 
 const certifications = [
