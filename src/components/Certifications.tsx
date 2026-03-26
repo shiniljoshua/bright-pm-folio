@@ -1,7 +1,4 @@
 import { useScrollFadeIn } from "@/hooks/useScrollFadeIn";
-import {
-  BarChart3, GitBranch, Kanban, PenTool, Database, Search, Users, Lightbulb
-} from "lucide-react";
 
 const certifications = [
   { name: "AI First Product Management Certification", org: "Airtribe" },
