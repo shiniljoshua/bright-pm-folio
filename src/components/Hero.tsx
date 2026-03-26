@@ -1,6 +1,6 @@
 import { Button } from "@/components/ui/button";
 import { Download, ArrowRight } from "lucide-react";
-import heroBg from "@/assets/hero-bg.png";
+
 
 const Hero = () => {
   const handleDownloadCV = () => {
