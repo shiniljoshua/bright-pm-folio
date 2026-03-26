@@ -2,7 +2,8 @@ import { useScrollFadeIn } from "@/hooks/useScrollFadeIn";
 import {
   Kanban, PenTool, Lightbulb, Database, BarChart3, Heart,
   Activity, Zap, Eraser, Workflow, Bot, Wrench,
-  Layout, Cloud, ClipboardList, Layers, CheckSquare, ListTodo, type LucideIcon
+  Layout, Cloud, ClipboardList, Layers, CheckSquare, ListTodo,
+  Rocket, Code, MousePointer, Globe, type LucideIcon
 } from "lucide-react";
 
 const certifications = [
@@ -32,6 +33,10 @@ const tools: { name: string; icon: LucideIcon }[] = [
   { name: "Confluence", icon: ListTodo },
   { name: "Trello", icon: CheckSquare },
   { name: "Asana", icon: ListTodo },
+  { name: "Emergent", icon: Rocket },
+  { name: "Replit", icon: Code },
+  { name: "Cursor", icon: MousePointer },
+  { name: "Google Antigravity", icon: Globe },
 ];
 
 const Certifications = () => {
