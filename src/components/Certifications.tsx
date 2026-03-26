@@ -1,4 +1,9 @@
 import { useScrollFadeIn } from "@/hooks/useScrollFadeIn";
+import {
+  Kanban, PenTool, Lightbulb, Database, BarChart3, Heart,
+  Activity, Zap, Eraser, Workflow, Bot, Wrench,
+  Layout, Cloud, ClipboardList, Layers, CheckSquare, ListTodo, type LucideIcon
+} from "lucide-react";
 
 const certifications = [
   { name: "AI First Product Management Certification", org: "Airtribe" },
@@ -7,10 +12,26 @@ const certifications = [
   { name: "Digital & Performance Strategist Certification", org: "CDA" },
 ];
 
-const tools = [
-  "Jira", "Figma", "Notion", "Miro", "SQL", "Google Analytics",
-  "Lovable", "Mixpanel", "Bolt", "Eraser", "n8n", "Claude",
-  "Make", "FigJam", "Whimsical", "Productboard", "Confluence", "Trello", "Asana",
+const tools: { name: string; icon: LucideIcon }[] = [
+  { name: "Jira", icon: Kanban },
+  { name: "Figma", icon: PenTool },
+  { name: "Notion", icon: Layout },
+  { name: "Miro", icon: Lightbulb },
+  { name: "SQL", icon: Database },
+  { name: "Google Analytics", icon: BarChart3 },
+  { name: "Lovable", icon: Heart },
+  { name: "Mixpanel", icon: Activity },
+  { name: "Bolt", icon: Zap },
+  { name: "Eraser", icon: Eraser },
+  { name: "n8n", icon: Workflow },
+  { name: "Claude", icon: Bot },
+  { name: "Make", icon: Wrench },
+  { name: "FigJam", icon: Layers },
+  { name: "Whimsical", icon: Cloud },
+  { name: "Productboard", icon: ClipboardList },
+  { name: "Confluence", icon: ListTodo },
+  { name: "Trello", icon: CheckSquare },
+  { name: "Asana", icon: ListTodo },
 ];
 
 const Certifications = () => {
@@ -47,8 +68,9 @@ const Certifications = () => {
           <h3 className="text-sm font-semibold uppercase tracking-widest text-muted-foreground mb-6">Product Tools</h3>
           <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-6 gap-4">
             {tools.map((tool) => (
-              <div key={tool} className="card-portfolio flex flex-col items-center gap-3 py-6">
-                <p className="text-sm font-medium text-foreground">{tool}</p>
+              <div key={tool.name} className="card-portfolio flex flex-col items-center gap-3 py-6">
+                <tool.icon size={22} className="text-primary" />
+                <p className="text-sm font-medium text-foreground">{tool.name}</p>
               </div>
             ))}
           </div>
