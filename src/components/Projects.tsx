@@ -131,7 +131,7 @@ const Projects = () => {
               {/* Toggle button */}
               <div className="px-4 pb-2">
                 <button
-                  onClick={() => setExpandedIndex(expandedIndex === index ? null : index)}
+                  onClick={() => setExpandedIndex(prev => prev === index ? null : index)}
                   className="flex items-center gap-1 text-[11px] font-medium text-primary hover:text-primary/80 transition-colors"
                 >
                   {expandedIndex === index ? "Hide Details" : "View Details"}
