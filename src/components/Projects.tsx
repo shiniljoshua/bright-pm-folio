@@ -175,11 +175,6 @@ const Projects = () => {
               )}
             </div>
           ))}
-                  </Button>
-                ))}
-              </div>
-            </div>
-          ))}
         </div>
       </div>
     </section>
