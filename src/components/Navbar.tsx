@@ -3,8 +3,9 @@ import { Menu, X, Download } from "lucide-react";
 import { Button } from "@/components/ui/button";
 
 const navLinks = [
-  { label: "Projects", href: "#projects" },
   { label: "My Story", href: "#about" },
+  { label: "Projects", href: "#projects" },
+  { label: "Certifications & Tools", href: "#skills" },
   { label: "Contact", href: "#contact" },
 ];
 
