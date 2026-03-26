@@ -2,9 +2,9 @@ import { Linkedin, Github, Mail, Download } from "lucide-react";
 import { Button } from "@/components/ui/button";
 
 const socials = [
-  { icon: Linkedin, href: "https://linkedin.com", label: "LinkedIn" },
-  { icon: Github, href: "https://github.com", label: "GitHub" },
-  { icon: Mail, href: "mailto:hello@example.com", label: "Email" },
+  { icon: Linkedin, href: "https://www.linkedin.com/in/shinil-joshua/", label: "LinkedIn" },
+  { icon: Github, href: "https://github.com/shiniljoshua", label: "GitHub" },
+  { icon: Mail, href: "mailto:shinil.joshua.mji@gmail.com", label: "Email" },
 ];
 
 const Contact = () => {
