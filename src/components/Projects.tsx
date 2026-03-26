@@ -71,6 +71,7 @@ const projects = [
 
 const Projects = () => {
   const { ref, isVisible } = useScrollFadeIn();
+  const [expandedIndex, setExpandedIndex] = useState<number | null>(null);
 
   return (
     <section id="projects" className="section-padding section-alt">
