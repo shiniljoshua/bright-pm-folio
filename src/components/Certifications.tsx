@@ -11,12 +11,9 @@ const certifications = [
 ];
 
 const tools = [
-  { name: "Jira", icon: Kanban },
-  { name: "Figma", icon: Search },
-  { name: "Notion", icon: PenTool },
-  { name: "Miro", icon: Lightbulb },
-  { name: "SQL", icon: Database },
-  { name: "Google Analytics", icon: BarChart3 },
+  "Jira", "Figma", "Notion", "Miro", "SQL", "Google Analytics",
+  "Lovable", "Mixpanel", "Bolt", "Eraser", "n8n", "Claude",
+  "Make", "FigJam", "Whimsical", "Productboard", "Confluence", "Trello", "Asana",
 ];
 
 const Certifications = () => {
