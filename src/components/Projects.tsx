@@ -95,8 +95,8 @@ const Projects = () => {
               }}
             >
               {/* Brand title card header */}
-              <div
-                className="px-5 py-6 relative overflow-hidden flex items-center justify-center min-h-[90px]"
+                <div
+                className="px-4 py-4 relative overflow-hidden flex items-center justify-center min-h-[60px]"
                 style={{
                   background: "linear-gradient(135deg, hsl(199 55% 45%), hsl(199 55% 35%))",
                 }}
@@ -107,27 +107,21 @@ const Projects = () => {
                     background: "linear-gradient(135deg, rgba(255,255,255,0.6) 0%, transparent 50%, rgba(255,255,255,0.1) 100%)",
                   }}
                 />
-                <div
-                  className="absolute top-0 left-0 right-0 h-1/2 opacity-20"
-                  style={{
-                    background: "linear-gradient(to bottom, rgba(255,255,255,0.9), transparent)",
-                  }}
-                />
-                <h3 className="relative z-10 text-2xl md:text-3xl font-extrabold text-white text-center tracking-tight drop-shadow-md uppercase">
+                <h3 className="relative z-10 text-lg md:text-xl font-extrabold text-white text-center tracking-tight drop-shadow-md uppercase">
                   {project.brand}
                 </h3>
               </div>
 
               {/* Subtitle */}
-              <div className="px-5 pt-3 pb-1">
+              <div className="px-4 pt-2 pb-1">
                 <p className="text-xs font-semibold text-primary tracking-wide">
                   {project.title}
                 </p>
               </div>
 
               {/* Body */}
-              <div className="px-5 pt-2 pb-2 flex-1 flex flex-col">
-                <p className="text-sm text-muted-foreground mb-4 leading-relaxed">
+              <div className="px-4 pt-1 pb-2 flex-1 flex flex-col">
+                <p className="text-xs text-muted-foreground mb-3 leading-relaxed">
                   {project.summary}
                 </p>
 
@@ -149,7 +143,7 @@ const Projects = () => {
               </div>
 
               {/* Footer */}
-              <div className="flex flex-wrap gap-1.5 px-5 pb-4 pt-2 border-t border-border/30">
+              <div className="flex flex-wrap gap-1.5 px-4 pb-3 pt-1 border-t border-border/30">
                 {project.buttons.map((btn) => (
                   <Button
                     key={btn}
