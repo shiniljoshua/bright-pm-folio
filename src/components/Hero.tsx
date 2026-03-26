@@ -1,5 +1,6 @@
 import { Button } from "@/components/ui/button";
 import { Download, ArrowRight } from "lucide-react";
+import heroBg from "@/assets/hero-bg.png";
 
 const Hero = () => {
   const handleDownloadCV = () => {
@@ -14,8 +15,17 @@ const Hero = () => {
   };
 
   return (
-    <section className="section-padding min-h-[90vh] flex items-center">
-      <div className="container mx-auto max-w-3xl text-center">
+    <section className="section-padding min-h-[90vh] flex items-center relative overflow-hidden">
+      {/* PM-themed background illustration */}
+      <div
+        className="absolute inset-0 z-0 opacity-[0.07]"
+        style={{
+          backgroundImage: `url(${heroBg})`,
+          backgroundSize: "cover",
+          backgroundPosition: "center",
+        }}
+      />
+      <div className="container mx-auto max-w-3xl text-center relative z-10">
         <p className="text-primary font-semibold tracking-wide uppercase text-sm mb-4 animate-fade-up">
           Aspiring Product Manager
         </p>
