@@ -113,15 +113,15 @@ const Projects = () => {
               </div>
 
               {/* Subtitle */}
-              <div className="px-5 pt-3 pb-1">
+              <div className="px-4 pt-2 pb-1">
                 <p className="text-xs font-semibold text-primary tracking-wide">
                   {project.title}
                 </p>
               </div>
 
               {/* Body */}
-              <div className="px-5 pt-2 pb-2 flex-1 flex flex-col">
-                <p className="text-sm text-muted-foreground mb-4 leading-relaxed">
+              <div className="px-4 pt-1 pb-2 flex-1 flex flex-col">
+                <p className="text-xs text-muted-foreground mb-3 leading-relaxed">
                   {project.summary}
                 </p>
 
