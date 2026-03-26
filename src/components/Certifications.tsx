@@ -37,6 +37,7 @@ const tools: { name: string; icon: LucideIcon }[] = [
   { name: "Replit", icon: Code },
   { name: "Cursor", icon: MousePointer },
   { name: "Google Antigravity", icon: Globe },
+  { name: "Visily", icon: Layout },
 ];
 
 const Certifications = () => {
