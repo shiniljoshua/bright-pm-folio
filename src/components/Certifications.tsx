@@ -1,4 +1,9 @@
 import { useScrollFadeIn } from "@/hooks/useScrollFadeIn";
+import {
+  Kanban, PenTool, Lightbulb, Database, BarChart3, Heart,
+  Activity, Zap, Eraser, Workflow, Bot, Wrench,
+  Layout, Cloud, ClipboardList, Layers, CheckSquare, ListTodo, type LucideIcon
+} from "lucide-react";
 
 const certifications = [
   { name: "AI First Product Management Certification", org: "Airtribe" },
@@ -7,10 +12,26 @@ const certifications = [
   { name: "Digital & Performance Strategist Certification", org: "CDA" },
 ];
 
-const tools = [
-  "Jira", "Figma", "Notion", "Miro", "SQL", "Google Analytics",
-  "Lovable", "Mixpanel", "Bolt", "Eraser", "n8n", "Claude",
-  "Make", "FigJam", "Whimsical", "Productboard", "Confluence", "Trello", "Asana",
+const tools: { name: string; icon: LucideIcon }[] = [
+  { name: "Jira", icon: Kanban },
+  { name: "Figma", icon: PenTool },
+  { name: "Notion", icon: Layout },
+  { name: "Miro", icon: Lightbulb },
+  { name: "SQL", icon: Database },
+  { name: "Google Analytics", icon: BarChart3 },
+  { name: "Lovable", icon: Heart },
+  { name: "Mixpanel", icon: Activity },
+  { name: "Bolt", icon: Zap },
+  { name: "Eraser", icon: Eraser },
+  { name: "n8n", icon: Workflow },
+  { name: "Claude", icon: Bot },
+  { name: "Make", icon: Wrench },
+  { name: "FigJam", icon: Layers },
+  { name: "Whimsical", icon: Cloud },
+  { name: "Productboard", icon: ClipboardList },
+  { name: "Confluence", icon: ListTodo },
+  { name: "Trello", icon: CheckSquare },
+  { name: "Asana", icon: ListTodo },
 ];
 
 const Certifications = () => {
