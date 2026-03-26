@@ -47,9 +47,8 @@ const Certifications = () => {
           <h3 className="text-sm font-semibold uppercase tracking-widest text-muted-foreground mb-6">Product Tools</h3>
           <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-6 gap-4">
             {tools.map((tool) => (
-              <div key={tool.name} className="card-portfolio flex flex-col items-center gap-3 py-6">
-                <tool.icon size={28} className="text-primary" />
-                <p className="text-sm font-medium text-foreground">{tool.name}</p>
+              <div key={tool} className="card-portfolio flex flex-col items-center gap-3 py-6">
+                <p className="text-sm font-medium text-foreground">{tool}</p>
               </div>
             ))}
           </div>
