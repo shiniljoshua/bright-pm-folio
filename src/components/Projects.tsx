@@ -87,7 +87,7 @@ const Projects = () => {
         </p>
 
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-          {projects.map((project) => (
+          {projects.map((project, index) => (
             <div
               key={project.title}
               className="rounded-xl overflow-hidden flex flex-col transition-all duration-300 hover:shadow-xl hover:-translate-y-1 shadow-md border border-primary/15"
@@ -97,7 +97,7 @@ const Projects = () => {
               }}
             >
               {/* Brand title card header */}
-                <div
+              <div
                 className="px-4 py-4 relative overflow-hidden flex items-center justify-center min-h-[60px]"
                 style={{
                   background: "linear-gradient(135deg, hsl(199 55% 45%), hsl(199 55% 35%))",
@@ -121,40 +121,60 @@ const Projects = () => {
                 </p>
               </div>
 
-              {/* Body */}
-              <div className="px-4 pt-1 pb-2 flex-1 flex flex-col">
-                <p className="text-xs text-muted-foreground mb-3 leading-relaxed">
+              {/* Summary */}
+              <div className="px-4 pt-1 pb-2 flex-1">
+                <p className="text-xs text-muted-foreground leading-relaxed">
                   {project.summary}
                 </p>
+              </div>
 
-                <div className="mb-4">
-                  <p className="text-[10px] font-semibold text-muted-foreground mb-2 uppercase tracking-widest">
-                    Process
-                  </p>
-                  <div className="flex flex-wrap gap-1.5">
-                    {project.tags.map((tag) => (
-                      <span
-                        key={tag}
-                        className="inline-block text-[11px] font-medium px-2 py-0.5 rounded-full border bg-primary/8 text-primary border-primary/20"
+              {/* Toggle button */}
+              <div className="px-4 pb-2">
+                <button
+                  onClick={() => setExpandedIndex(expandedIndex === index ? null : index)}
+                  className="flex items-center gap-1 text-[11px] font-medium text-primary hover:text-primary/80 transition-colors"
+                >
+                  {expandedIndex === index ? "Hide Details" : "View Details"}
+                  {expandedIndex === index ? <ChevronUp size={14} /> : <ChevronDown size={14} />}
+                </button>
+              </div>
+
+              {/* Expandable: Process + Buttons */}
+              {expandedIndex === index && (
+                <div className="animate-in fade-in slide-in-from-top-2 duration-200">
+                  <div className="px-4 pb-2">
+                    <p className="text-[10px] font-semibold text-muted-foreground mb-2 uppercase tracking-widest">
+                      Process
+                    </p>
+                    <div className="flex flex-wrap gap-1.5">
+                      {project.tags.map((tag) => (
+                        <span
+                          key={tag}
+                          className="inline-block text-[11px] font-medium px-2 py-0.5 rounded-full border bg-primary/8 text-primary border-primary/20"
+                        >
+                          {tag}
+                        </span>
+                      ))}
+                    </div>
+                  </div>
+
+                  <div className="flex flex-wrap gap-1.5 px-4 pb-3 pt-1 border-t border-border/30">
+                    {project.buttons.map((btn) => (
+                      <Button
+                        key={btn}
+                        variant="ghost"
+                        size="sm"
+                        className="text-xs h-7 px-2.5 text-primary hover:text-primary hover:bg-primary/10 gap-1"
                       >
-                        {tag}
-                      </span>
+                        <ExternalLink size={11} />
+                        {btn}
+                      </Button>
                     ))}
                   </div>
                 </div>
-              </div>
-
-              {/* Footer */}
-              <div className="flex flex-wrap gap-1.5 px-4 pb-3 pt-1 border-t border-border/30">
-                {project.buttons.map((btn) => (
-                  <Button
-                    key={btn}
-                    variant="ghost"
-                    size="sm"
-                    className="text-xs h-7 px-2.5 text-primary hover:text-primary hover:bg-primary/10 gap-1"
-                  >
-                    <ExternalLink size={11} />
-                    {btn}
+              )}
+            </div>
+          ))}
                   </Button>
                 ))}
               </div>
