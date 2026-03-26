@@ -86,11 +86,11 @@ const Projects = () => {
           A selection of products I've shaped — from discovery through delivery.
         </p>
 
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+        <div className="grid grid-cols-1 items-start md:grid-cols-2 lg:grid-cols-3 gap-6">
           {projects.map((project, index) => (
             <div
               key={project.title}
-              className="rounded-xl overflow-hidden flex flex-col transition-all duration-300 hover:shadow-xl hover:-translate-y-1 shadow-md border border-primary/15"
+              className="self-start rounded-xl overflow-hidden flex flex-col transition-all duration-300 hover:shadow-xl hover:-translate-y-1 shadow-md border border-primary/15"
               style={{
                 background: "linear-gradient(145deg, rgba(255,255,255,0.95), rgba(255,255,255,0.75))",
                 backdropFilter: "blur(20px)",
