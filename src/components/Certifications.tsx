@@ -4,10 +4,10 @@ import {
 } from "lucide-react";
 
 const certifications = [
+  { name: "AI First Product Management Certification", org: "Airtribe" },
   { name: "Certified Scrum Product Owner (CSPO)", org: "Scrum Alliance" },
   { name: "Google Analytics Certification", org: "Google" },
-  { name: "Product Management Fundamentals", org: "Product School" },
-  { name: "ITIL Foundation Certification", org: "Axelos" },
+  { name: "Digital & Performance Strategist Certification", org: "CDA" },
 ];
 
 const tools = [
