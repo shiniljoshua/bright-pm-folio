@@ -18,7 +18,7 @@ const Hero = () => {
     <section className="section-padding min-h-[90vh] flex items-center relative overflow-hidden">
       {/* PM-themed background illustration */}
       <div
-        className="absolute inset-0 z-0 opacity-[0.07]"
+        className="absolute inset-0 z-0 opacity-[0.15]"
         style={{
           backgroundImage: `url(${heroBg})`,
           backgroundSize: "cover",
