@@ -17,15 +17,15 @@ const Hero = () => {
     <section className="section-padding min-h-[90vh] flex items-center">
       <div className="container mx-auto max-w-3xl text-center">
         <p className="text-primary font-semibold tracking-wide uppercase text-sm mb-4 animate-fade-up">
-          Aspiring Technical Product Manager
+          Aspiring Product Manager
         </p>
         <h1
           className="text-4xl md:text-5xl lg:text-6xl font-extrabold text-foreground leading-[1.08] mb-6 animate-fade-up"
           style={{ animationDelay: "0.1s" }}
         >
-          Execution is Everything.{" "}
-          <span className="text-primary">Bridging User Needs</span> and{" "}
-          <span className="text-primary">Technical Reality</span>.
+          Ideas are easy.{" "}
+          <span className="text-primary">I am here for the hard part</span>:{" "}
+          <span className="text-primary">making them real</span>.
         </h1>
         <p
           className="text-lg text-muted-foreground max-w-xl mx-auto mb-8 animate-fade-up leading-relaxed"
