@@ -15,17 +15,8 @@ const Hero = () => {
   };
 
   return (
-    <section className="section-padding min-h-[90vh] flex items-center relative overflow-hidden">
-      {/* PM-themed background illustration */}
-      <div
-        className="absolute inset-0 z-0 opacity-[0.15]"
-        style={{
-          backgroundImage: `url(${heroBg})`,
-          backgroundSize: "cover",
-          backgroundPosition: "center",
-        }}
-      />
-      <div className="container mx-auto max-w-3xl text-center relative z-10">
+    <section className="section-padding min-h-[90vh] flex items-center">
+      <div className="container mx-auto max-w-3xl text-center">
         <p className="text-primary font-semibold tracking-wide uppercase text-sm mb-4 animate-fade-up">
           Aspiring Product Manager
         </p>
