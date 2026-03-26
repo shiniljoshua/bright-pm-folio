@@ -1,9 +1,10 @@
+import { useState } from "react";
 import { useScrollFadeIn } from "@/hooks/useScrollFadeIn";
 import {
   Kanban, PenTool, Lightbulb, Database, BarChart3, Heart,
   Activity, Zap, Eraser, Workflow, Bot, Wrench,
   Layout, Cloud, ClipboardList, Layers, CheckSquare, ListTodo,
-  Rocket, Code, MousePointer, Globe, type LucideIcon
+  Rocket, Code, MousePointer, Globe, ChevronDown, ChevronUp, type LucideIcon
 } from "lucide-react";
 
 const certifications = [
@@ -15,33 +16,38 @@ const certifications = [
 
 const tools: { name: string; icon: LucideIcon }[] = [
   { name: "Jira", icon: Kanban },
+  { name: "Lovable", icon: Heart },
+  { name: "Mixpanel", icon: Activity },
+  { name: "Cursor", icon: MousePointer },
+  { name: "n8n", icon: Workflow },
+  { name: "Trello", icon: CheckSquare },
   { name: "Figma", icon: PenTool },
   { name: "Notion", icon: Layout },
   { name: "Miro", icon: Lightbulb },
   { name: "SQL", icon: Database },
   { name: "Google Analytics", icon: BarChart3 },
-  { name: "Lovable", icon: Heart },
-  { name: "Mixpanel", icon: Activity },
   { name: "Bolt", icon: Zap },
   { name: "Eraser", icon: Eraser },
-  { name: "n8n", icon: Workflow },
   { name: "Claude", icon: Bot },
   { name: "Make", icon: Wrench },
   { name: "FigJam", icon: Layers },
   { name: "Whimsical", icon: Cloud },
   { name: "Productboard", icon: ClipboardList },
   { name: "Confluence", icon: ListTodo },
-  { name: "Trello", icon: CheckSquare },
   { name: "Asana", icon: ListTodo },
   { name: "Emergent", icon: Rocket },
   { name: "Replit", icon: Code },
-  { name: "Cursor", icon: MousePointer },
   { name: "Google Antigravity", icon: Globe },
   { name: "Visily", icon: Layout },
 ];
 
+const VISIBLE_COUNT = 6;
+
 const Certifications = () => {
   const { ref, isVisible } = useScrollFadeIn();
+  const [showAll, setShowAll] = useState(false);
+
+  const visibleTools = showAll ? tools : tools.slice(0, VISIBLE_COUNT);
 
   return (
     <section id="skills" className="section-padding section-alt">
@@ -73,12 +79,21 @@ const Certifications = () => {
         <div>
           <h3 className="text-sm font-semibold uppercase tracking-widest text-muted-foreground mb-6">Product Tools</h3>
           <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-6 gap-4">
-            {tools.map((tool) => (
+            {visibleTools.map((tool) => (
               <div key={tool.name} className="card-portfolio flex flex-col items-center gap-3 py-6">
                 <tool.icon size={22} className="text-primary" />
                 <p className="text-sm font-medium text-foreground">{tool.name}</p>
               </div>
             ))}
+          </div>
+          <div className="flex justify-center mt-6">
+            <button
+              onClick={() => setShowAll(!showAll)}
+              className="flex items-center gap-2 text-sm font-medium text-primary hover:text-primary/80 transition-colors"
+            >
+              {showAll ? "Show Less" : `Show All ${tools.length} Tools`}
+              {showAll ? <ChevronUp size={16} /> : <ChevronDown size={16} />}
+            </button>
           </div>
         </div>
       </div>
