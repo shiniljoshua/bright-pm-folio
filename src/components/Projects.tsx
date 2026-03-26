@@ -1,6 +1,7 @@
+import { useState } from "react";
 import { useScrollFadeIn } from "@/hooks/useScrollFadeIn";
 import { Button } from "@/components/ui/button";
-import { ExternalLink } from "lucide-react";
+import { ExternalLink, ChevronDown, ChevronUp } from "lucide-react";
 
 const projects = [
   {
