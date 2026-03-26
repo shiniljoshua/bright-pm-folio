@@ -37,16 +37,16 @@ const About = () => {
           {/* Text Column */}
           <div className="space-y-5 text-muted-foreground text-lg leading-relaxed">
             <p className="text-foreground font-semibold text-xl">
-              I'm a problem solver who likes working at the intersection of users and systems.
+              I am a problem solver who enjoys working at the intersection of users and systems.
             </p>
             <p>
-              I started with a B.Tech in Computer Science from Government Engineering College, Thrissur, and spent the first few years in production support and incident management. Managing live systems taught me one simple thing — <span className="text-foreground font-medium">when something breaks, it directly impacts the user.</span> That's where I learned to think in terms of impact, priorities, and root causes.
+              I began with a Bachelor of Technology in Computer Science from Government Engineering College Thrissur and spent my early years in production support and incident management. Working with live systems taught me one clear lesson — <span className="text-foreground font-medium">when something breaks, it directly impacts the user.</span> That experience shaped how I think about impact, priorities, and root causes.
             </p>
             <p>
-              Over time, this shifted how I looked at problems. I moved from fixing issues to understanding <span className="text-foreground font-medium">why</span> they happen and how to prevent them. That naturally led me into Product Management.
+              Over time, my approach evolved. I moved from simply fixing issues to understanding <span className="text-foreground font-medium">why</span> they happen and how they can be prevented. This shift naturally led me into Product Management.
             </p>
             <p>
-              Today, I focus on understanding users, breaking down problems, and making clear, data-driven decisions. My goal is simple — <span className="text-primary font-medium">build products that are reliable, useful, and actually solve real problems.</span>
+              Today, I focus on deeply understanding users, breaking down complex problems, and making clear data driven decisions. My goal is simple — <span className="text-primary font-medium">build products that are reliable, useful, and truly solve real problems.</span>
             </p>
           </div>
         </div>
