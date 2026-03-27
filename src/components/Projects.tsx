@@ -1,6 +1,5 @@
 import { useState } from "react";
 import { useScrollFadeIn } from "@/hooks/useScrollFadeIn";
-import { Button } from "@/components/ui/button";
 import { ExternalLink, ChevronDown, ChevronUp } from "lucide-react";
 
 const projects = [
@@ -103,7 +102,7 @@ const Projects = () => {
   const [expandedIndex, setExpandedIndex] = useState<number | null>(null);
 
   return (
-    <section id="projects" className="section-padding section-alt">
+    <section id="projects" className="section-padding">
       <div
         ref={ref}
         className={`container mx-auto max-w-6xl transition-all duration-700 ${isVisible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-6"}`}
@@ -111,57 +110,42 @@ const Projects = () => {
         <h2 className="text-3xl md:text-4xl font-bold text-foreground mb-4 text-center">
           Project Gallery
         </h2>
-        <p className="text-muted-foreground text-center mb-12 max-w-lg mx-auto">
+        <p className="text-muted-foreground text-center mb-16 max-w-lg mx-auto">
           A showcase of solutions crafted through research, strategy, and execution.
         </p>
 
-        <div className="grid grid-cols-1 items-start md:grid-cols-2 lg:grid-cols-3 gap-6">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
           {projects.map((project, index) => (
             <div
               key={project.title}
-              className="self-start rounded-xl overflow-hidden flex flex-col transition-all duration-300 hover:shadow-xl hover:-translate-y-1 shadow-md border border-primary/15"
-              style={{
-                background: "linear-gradient(145deg, rgba(255,255,255,0.95), rgba(255,255,255,0.75))",
-                backdropFilter: "blur(20px)",
-              }}
+              className={`self-start rounded-xl overflow-hidden flex flex-col border border-border bg-background/60 backdrop-blur-sm transition-all duration-500 ease-in-out hover:shadow-xl hover:-translate-y-1 ${isVisible ? `animate-stagger-${Math.min(index + 1, 9)}` : "opacity-0"}`}
             >
               {/* Brand title card header */}
-              <div
-                className="px-4 py-4 relative overflow-hidden flex items-center justify-center min-h-[60px]"
-                style={{
-                  background: "linear-gradient(135deg, hsl(199 55% 45%), hsl(199 55% 35%))",
-                }}
-              >
-                <div
-                  className="absolute inset-0 opacity-20"
-                  style={{
-                    background: "linear-gradient(135deg, rgba(255,255,255,0.6) 0%, transparent 50%, rgba(255,255,255,0.1) 100%)",
-                  }}
-                />
-                <h3 className="relative z-10 text-lg md:text-xl font-extrabold text-white text-center tracking-tight drop-shadow-md uppercase">
+              <div className="px-5 py-5 border-b border-border flex items-center justify-center min-h-[60px]">
+                <h3 className="text-sm font-bold text-foreground text-center tracking-widest uppercase">
                   {project.brand}
                 </h3>
               </div>
 
               {/* Subtitle */}
-              <div className="px-4 pt-2 pb-1">
+              <div className="px-5 pt-4 pb-1">
                 <p className="text-xs font-semibold text-primary tracking-wide">
                   {project.title}
                 </p>
               </div>
 
               {/* Summary */}
-              <div className="px-4 pt-1 pb-2 flex-1">
-                <p className="text-xs text-muted-foreground leading-relaxed">
+              <div className="px-5 pt-2 pb-3 flex-1">
+                <p className="text-sm text-muted-foreground leading-relaxed">
                   {project.summary}
                 </p>
               </div>
 
               {/* Toggle button */}
-              <div className="px-4 pb-2">
+              <div className="px-5 pb-3">
                 <button
                   onClick={() => setExpandedIndex(prev => prev === index ? null : index)}
-                  className="flex items-center gap-1 text-[11px] font-medium text-primary hover:text-primary/80 transition-colors"
+                  className="flex items-center gap-1.5 text-xs font-medium text-muted-foreground hover:text-foreground transition-all duration-500 ease-in-out"
                 >
                   {expandedIndex === index ? "Hide Details" : "View Details"}
                   {expandedIndex === index ? <ChevronUp size={14} /> : <ChevronDown size={14} />}
@@ -170,16 +154,16 @@ const Projects = () => {
 
               {/* Expandable: Process + Buttons */}
               {expandedIndex === index && (
-                <div className="animate-in fade-in slide-in-from-top-2 duration-200">
-                  <div className="px-4 pb-2">
-                    <p className="text-[10px] font-semibold text-muted-foreground mb-2 uppercase tracking-widest">
+                <div className="animate-in fade-in slide-in-from-top-2 duration-300">
+                  <div className="px-5 pb-3">
+                    <p className="text-[10px] font-semibold text-muted-foreground/50 mb-3 uppercase tracking-[0.15em]">
                       Process
                     </p>
-                    <div className="flex flex-wrap gap-1.5">
+                    <div className="flex flex-wrap gap-2">
                       {project.tags.map((tag) => (
                         <span
                           key={tag}
-                          className="inline-block text-[11px] font-medium px-2 py-0.5 rounded-full border bg-primary/8 text-primary border-primary/20"
+                          className="inline-block text-[10px] font-medium px-2.5 py-1 rounded-full uppercase tracking-wide bg-muted text-muted-foreground/60"
                         >
                           {tag}
                         </span>
@@ -187,27 +171,28 @@ const Projects = () => {
                     </div>
                   </div>
 
-                  <div className="flex flex-wrap gap-1.5 px-4 pb-3 pt-1 border-t border-border/30">
+                  <div className="flex flex-col gap-1 px-5 pb-4 pt-2 border-t border-border">
                     {project.buttons.map((btn) => (
-                      <Button
-                        key={btn.label}
-                        variant="ghost"
-                        size="sm"
-                        className="text-xs h-7 px-2.5 text-primary hover:text-primary hover:bg-primary/10 gap-1"
-                        asChild={!!btn.url}
-                      >
-                        {btn.url ? (
-                          <a href={btn.url} target="_blank" rel="noopener noreferrer">
-                            <ExternalLink size={11} />
-                            {btn.label}
-                          </a>
-                        ) : (
-                          <span>
-                            <ExternalLink size={11} />
-                            {btn.label}
-                          </span>
-                        )}
-                      </Button>
+                      btn.url ? (
+                        <a
+                          key={btn.label}
+                          href={btn.url}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="link-underline text-xs py-1"
+                        >
+                          <ExternalLink size={11} className="shrink-0" />
+                          {btn.label}
+                        </a>
+                      ) : (
+                        <span
+                          key={btn.label}
+                          className="inline-flex items-center gap-1 text-xs py-1 text-muted-foreground/40 cursor-default"
+                        >
+                          <ExternalLink size={11} className="shrink-0" />
+                          {btn.label}
+                        </span>
+                      )
                     ))}
                   </div>
                 </div>

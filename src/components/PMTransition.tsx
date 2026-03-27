@@ -31,7 +31,7 @@ const PMTransition = () => {
   const { ref, isVisible } = useScrollFadeIn();
 
   return (
-    <section className="section-padding">
+    <section className="section-padding section-alt">
       <div
         ref={ref}
         className={`container mx-auto max-w-5xl transition-all duration-700 ${isVisible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-6"}`}
@@ -39,25 +39,25 @@ const PMTransition = () => {
         <h2 className="text-3xl md:text-4xl font-bold text-foreground mb-4 text-center">
           My PM Transition
         </h2>
-        <p className="text-muted-foreground text-center mb-14 max-w-2xl mx-auto">
+        <p className="text-muted-foreground text-center mb-16 max-w-2xl mx-auto">
           From firefighting production incidents to building products users love.
         </p>
 
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-10">
           {panels.map((panel, i) => (
             <div key={panel.title} className="flex flex-col items-center text-center">
               {/* Step indicator */}
-              <div className="flex items-center gap-2 mb-4">
-                <span className="w-7 h-7 rounded-full bg-primary text-primary-foreground text-xs font-bold flex items-center justify-center">
+              <div className="flex items-center gap-2 mb-5">
+                <span className="w-7 h-7 rounded-full border border-foreground text-foreground text-xs font-bold flex items-center justify-center">
                   {i + 1}
                 </span>
-                <span className="text-xs font-semibold uppercase tracking-wider text-primary">
+                <span className="text-xs font-semibold uppercase tracking-widest text-muted-foreground">
                   {panel.label}
                 </span>
               </div>
 
               {/* Image */}
-              <div className="w-full aspect-square rounded-xl overflow-hidden border border-border bg-muted/30 mb-5">
+              <div className="w-full aspect-square rounded-xl overflow-hidden border border-border mb-6">
                 <img
                   src={panel.image}
                   alt={panel.title}

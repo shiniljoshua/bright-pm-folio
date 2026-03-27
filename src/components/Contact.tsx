@@ -28,11 +28,11 @@ const Contact = () => {
         <h2 className="text-3xl md:text-4xl font-bold text-foreground mb-4">
           Let's Connect
         </h2>
-        <p className="text-muted-foreground mb-8 max-w-md mx-auto">
+        <p className="text-muted-foreground mb-10 max-w-md mx-auto">
           Open to new opportunities, collaborations, and conversations about product.
         </p>
 
-        <Button variant="hero" size="lg" onClick={handleDownloadCV} className="mb-8">
+        <Button variant="hero" size="lg" onClick={handleDownloadCV} className="mb-10">
           <Download className="mr-1" /> Download CV
         </Button>
 
@@ -44,13 +44,13 @@ const Contact = () => {
               target="_blank"
               rel="noopener noreferrer"
               aria-label={s.label}
-              className="w-12 h-12 rounded-full border border-border flex items-center justify-center text-muted-foreground hover:text-primary hover:border-primary/30 transition-colors duration-200"
+              className="w-12 h-12 rounded-full border border-border flex items-center justify-center text-muted-foreground hover:text-foreground hover:border-foreground/30 transition-all duration-500 ease-in-out"
             >
               <s.icon size={20} />
             </a>
           ))}
         </div>
-        <p className="text-xs text-muted-foreground mt-12">
+        <p className="text-xs text-muted-foreground mt-14">
           © {new Date().getFullYear()} Shinil Joshua. Built with care.
         </p>
       </div>

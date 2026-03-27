@@ -2,29 +2,29 @@
 @tailwind components;
 @tailwind utilities;
 
-@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,400;0,600;1,400;1,600&display=swap');
 
 @layer base {
   :root {
     --background: 0 0% 100%;
-    --foreground: 0 0% 0%;
+    --foreground: 0 0% 7%;
 
-    --card: 210 33% 98%;
-    --card-foreground: 215 25% 15%;
+    --card: 0 0% 100%;
+    --card-foreground: 0 0% 7%;
 
     --popover: 0 0% 100%;
-    --popover-foreground: 215 25% 15%;
+    --popover-foreground: 0 0% 7%;
 
-    --primary: 199 55% 45%;
+    --primary: 211 100% 50%;
     --primary-foreground: 0 0% 100%;
 
-    --secondary: 210 33% 96%;
-    --secondary-foreground: 215 25% 15%;
+    --secondary: 210 40% 96%;
+    --secondary-foreground: 0 0% 7%;
 
-    --muted: 210 33% 96%;
+    --muted: 210 40% 96%;
     --muted-foreground: 215 16% 47%;
 
-    --accent: 199 55% 45%;
+    --accent: 211 100% 50%;
     --accent-foreground: 0 0% 100%;
 
     --destructive: 0 84% 60%;
@@ -32,15 +32,16 @@
 
     --border: 214 32% 91%;
     --input: 214 32% 91%;
-    --ring: 199 55% 45%;
+    --ring: 211 100% 50%;
 
     --radius: 0.75rem;
 
-    --shadow-card: 0 1px 3px 0 rgba(0, 0, 0, 0.04), 0 1px 2px -1px rgba(0, 0, 0, 0.03);
-    --shadow-card-hover: 0 10px 25px -5px rgba(0, 0, 0, 0.06), 0 8px 10px -6px rgba(0, 0, 0, 0.04);
+    --shadow-card: 0 1px 3px 0 rgba(0, 0, 0, 0.03);
+    --shadow-card-hover: 0 20px 40px -12px rgba(0, 0, 0, 0.08);
 
     --font-display: 'Plus Jakarta Sans', sans-serif;
     --font-body: 'Plus Jakarta Sans', sans-serif;
+    --font-serif: 'Playfair Display', Georgia, serif;
   }
 }
 
@@ -56,25 +57,64 @@
 
   h1, h2, h3 {
     font-family: var(--font-display);
+    letter-spacing: -0.02em;
   }
 }
 
 @layer utilities {
   .section-padding {
-    @apply py-20 md:py-28 px-6 md:px-8;
+    @apply py-24 md:py-32 px-6 md:px-8;
   }
 
   .section-alt {
-    background-color: hsl(210 33% 98%);
+    background-color: hsl(210 40% 98.5%);
   }
 
   .card-portfolio {
-    @apply rounded-xl border border-border bg-background p-6 transition-all duration-300;
+    @apply rounded-xl border border-border bg-background/80 p-6 transition-all duration-500 ease-in-out;
+    backdrop-filter: blur(8px);
     box-shadow: var(--shadow-card);
   }
 
   .card-portfolio:hover {
     box-shadow: var(--shadow-card-hover);
-    transform: translateY(-2px);
+    transform: translateY(-4px);
+  }
+
+  /* Staggered fade-in-up for scroll reveals */
+  @keyframes fadeInUp {
+    from {
+      opacity: 0;
+      transform: translateY(30px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+
+  .animate-stagger-1 { animation: fadeInUp 0.6s ease-out 0.1s both; }
+  .animate-stagger-2 { animation: fadeInUp 0.6s ease-out 0.2s both; }
+  .animate-stagger-3 { animation: fadeInUp 0.6s ease-out 0.3s both; }
+  .animate-stagger-4 { animation: fadeInUp 0.6s ease-out 0.4s both; }
+  .animate-stagger-5 { animation: fadeInUp 0.6s ease-out 0.5s both; }
+  .animate-stagger-6 { animation: fadeInUp 0.6s ease-out 0.6s both; }
+  .animate-stagger-7 { animation: fadeInUp 0.6s ease-out 0.7s both; }
+  .animate-stagger-8 { animation: fadeInUp 0.6s ease-out 0.8s both; }
+  .animate-stagger-9 { animation: fadeInUp 0.6s ease-out 0.9s both; }
+
+  /* Underline expand on hover */
+  .link-underline {
+    @apply relative inline-flex items-center gap-1 text-foreground/70 transition-colors duration-500 ease-in-out;
+  }
+  .link-underline::after {
+    content: '';
+    @apply absolute bottom-0 left-0 w-0 h-px bg-primary transition-all duration-500 ease-in-out;
+  }
+  .link-underline:hover {
+    @apply text-primary;
+  }
+  .link-underline:hover::after {
+    @apply w-full;
   }
 }
