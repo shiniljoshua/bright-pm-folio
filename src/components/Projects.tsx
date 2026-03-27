@@ -112,7 +112,7 @@ const Projects = () => {
           Project Gallery
         </h2>
         <p className="text-muted-foreground text-center mb-12 max-w-lg mx-auto">
-          A selection of products I've shaped — from discovery through delivery.
+          A showcase of solutions crafted through research, strategy, and execution.
         </p>
 
         <div className="grid grid-cols-1 items-start md:grid-cols-2 lg:grid-cols-3 gap-6">
