@@ -50,22 +50,22 @@ const Certifications = () => {
   const visibleTools = showAll ? tools : tools.slice(0, VISIBLE_COUNT);
 
   return (
-    <section id="skills" className="section-padding section-alt">
+    <section id="skills" className="section-padding">
       <div
         ref={ref}
         className={`container mx-auto max-w-5xl transition-all duration-700 ${isVisible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-6"}`}
       >
-        <h2 className="text-3xl md:text-4xl font-bold text-foreground mb-12 text-center">
+        <h2 className="text-3xl md:text-4xl font-bold text-foreground mb-14 text-center">
           Certifications & Tools
         </h2>
 
         {/* Certifications */}
-        <div className="mb-14">
-          <h3 className="text-sm font-semibold uppercase tracking-widest text-muted-foreground mb-6">Certifications</h3>
+        <div className="mb-16">
+          <h3 className="text-xs font-semibold uppercase tracking-widest text-muted-foreground/50 mb-6">Certifications</h3>
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
             {certifications.map((cert) => (
               <div key={cert.name} className="card-portfolio flex items-center gap-4">
-                <div className="w-2 h-2 rounded-full bg-primary shrink-0" />
+                <div className="w-1.5 h-1.5 rounded-full bg-primary shrink-0" />
                 <div>
                   <p className="font-semibold text-foreground">{cert.name}</p>
                   <p className="text-sm text-muted-foreground">{cert.org}</p>
@@ -77,19 +77,19 @@ const Certifications = () => {
 
         {/* Product Tools */}
         <div>
-          <h3 className="text-sm font-semibold uppercase tracking-widest text-muted-foreground mb-6">Product Tools</h3>
+          <h3 className="text-xs font-semibold uppercase tracking-widest text-muted-foreground/50 mb-6">Product Tools</h3>
           <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-6 gap-4">
             {visibleTools.map((tool) => (
               <div key={tool.name} className="card-portfolio flex flex-col items-center gap-3 py-6">
-                <tool.icon size={22} className="text-primary" />
+                <tool.icon size={20} className="text-muted-foreground" />
                 <p className="text-sm font-medium text-foreground">{tool.name}</p>
               </div>
             ))}
           </div>
-          <div className="flex justify-center mt-6">
+          <div className="flex justify-center mt-8">
             <button
               onClick={() => setShowAll(!showAll)}
-              className="flex items-center gap-2 text-sm font-medium text-primary hover:text-primary/80 transition-colors"
+              className="flex items-center gap-2 text-sm font-medium text-muted-foreground hover:text-foreground transition-all duration-500 ease-in-out"
             >
               {showAll ? "Show Less" : `Show All ${tools.length} Tools`}
               {showAll ? <ChevronUp size={16} /> : <ChevronDown size={16} />}

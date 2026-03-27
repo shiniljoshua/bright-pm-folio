@@ -28,12 +28,12 @@ const Navbar = () => {
 
   return (
     <nav
-      className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
-        scrolled ? "bg-background/80 backdrop-blur-lg border-b border-border shadow-sm" : "bg-transparent"
+      className={`fixed top-0 left-0 right-0 z-50 transition-all duration-500 ease-in-out ${
+        scrolled ? "bg-background/80 backdrop-blur-xl border-b border-border" : "bg-transparent"
       }`}
     >
       <div className="container mx-auto max-w-5xl flex items-center justify-between h-16 px-6">
-        <a href="#" className="text-lg font-bold text-foreground font-body tracking-tight">
+        <a href="#" className="text-base font-bold text-foreground tracking-tight">
           Shinil Joshua
         </a>
 
@@ -42,7 +42,7 @@ const Navbar = () => {
             <a
               key={link.label}
               href={link.href}
-              className="text-sm font-medium text-muted-foreground hover:text-foreground transition-colors"
+              className="text-sm font-medium text-muted-foreground hover:text-foreground transition-all duration-500 ease-in-out"
             >
               {link.label}
             </a>
@@ -62,7 +62,7 @@ const Navbar = () => {
       </div>
 
       {open && (
-        <div className="md:hidden bg-background border-b border-border px-6 pb-4 space-y-3">
+        <div className="md:hidden bg-background/95 backdrop-blur-xl border-b border-border px-6 pb-4 space-y-3">
           {navLinks.map((link) => (
             <a
               key={link.label}
