@@ -190,13 +190,23 @@ const Projects = () => {
                   <div className="flex flex-wrap gap-1.5 px-4 pb-3 pt-1 border-t border-border/30">
                     {project.buttons.map((btn) => (
                       <Button
-                        key={btn}
+                        key={btn.label}
                         variant="ghost"
                         size="sm"
                         className="text-xs h-7 px-2.5 text-primary hover:text-primary hover:bg-primary/10 gap-1"
+                        asChild={!!btn.url}
                       >
-                        <ExternalLink size={11} />
-                        {btn}
+                        {btn.url ? (
+                          <a href={btn.url} target="_blank" rel="noopener noreferrer">
+                            <ExternalLink size={11} />
+                            {btn.label}
+                          </a>
+                        ) : (
+                          <span>
+                            <ExternalLink size={11} />
+                            {btn.label}
+                          </span>
+                        )}
                       </Button>
                     ))}
                   </div>
