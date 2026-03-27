@@ -33,7 +33,7 @@ const projects = [
     buttons: ["Case Study", "Presentation Summary"],
   },
   {
-    brand: "AI Learning Engine",
+    brand: "AI - LEARNING ENGINE",
     title: "AI Powered Personalised Learning Recommendation System",
     summary: "Designed system architecture to improve engagement by 25% and completion by 30%. Combined product thinking with scalable system design for learners, instructors, and admins.",
     tags: ["User Stories", "Functional Requirements", "Non-Functional Requirements", "Core System Design", "Trade-Off Analysis", "Assumptions & Future Planning"],
