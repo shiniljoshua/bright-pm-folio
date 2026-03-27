@@ -9,63 +9,92 @@ const projects = [
     title: "YouTube Premium Growth Strategy",
     summary: "Analyzed the gap between YouTube's massive user base and its Premium adoption. Studied user behavior, identified barriers to upgrade, and proposed product and experience improvements to drive meaningful growth.",
     tags: ["User Research & Questionnaire", "Persona Creation & Problem Definition", "Top 6 Solutions Objective", "Prioritization Using RICE Framework"],
-    buttons: ["Detailed Analysis", "Presentation Summary"],
+    buttons: [
+      { label: "Detailed Analysis", url: "https://gamma.app/docs/YouTube-Premium-Growth-Strategy-dzhxa658sjlyyia" },
+      { label: "Presentation Summary", url: "https://gamma.app/docs/YouTube-Premium-Growth-Strategy-hu2r7oygwno6rqa" },
+    ],
   },
   {
     brand: "Cookify Me",
     title: "Meal Planning App",
     summary: "Designed a meal planning tool for busy users to organize their week's meals in a smarter, faster way. The prototype helps people plan based on time, dietary restrictions, and available ingredients.",
     tags: ["Define Target User & Problem", "Map Key User Flows", "Build Prototype (Lovable)", "Test & Refine"],
-    buttons: ["Detailed Analysis", "Presentation Summary", "Prototype"],
+    buttons: [
+      { label: "Detailed Analysis", url: "https://gamma.app/docs/Created-by-Shinil-Joshua-0kyu5aptexwwulq" },
+      { label: "Presentation Summary", url: "https://gamma.app/docs/Cookify-Me-AI-Powered-Meal-Planning-App-lpgb3hhnsosgiib" },
+      { label: "Prototype", url: "https://cookifyme.lovable.app/" },
+    ],
   },
   {
     brand: "Zepto",
     title: "Product Discovery: Pet Salon on Wheels",
     summary: "Evaluated a new growth opportunity for Zepto by exploring expansion into the pet care segment. Defined a strategy to drive user engagement, build brand recall, and increase repeat purchases.",
     tags: ["Market Research & Competitor Analysis", "User Interviews & Insights"],
-    buttons: ["Market Research & Competitor Analysis", "User Interviews & Behavioural Research"],
+    buttons: [
+      { label: "Market Research & Competitor Analysis", url: "https://gamma.app/docs/Zepto-Pet-Salon-on-Wheels-Initiative-bdc1tucw6203h0a" },
+      { label: "User Interviews & Behavioural Research", url: "https://gamma.app/docs/Zepto-Pet-Salon-on-Wheels-Initiative-1g8xehn8pf3cexs" },
+    ],
   },
   {
     brand: "Ola",
     title: "Ola Share Adoption Case Study",
     summary: "Studied why users avoid ride sharing despite cost advantages. Broke down the problem using Jobs To Be Done and first principles thinking to position Ola Share as the default choice.",
     tags: ["First Principles Thinking", "JTBD Framework", "Review User Behavior & Signals", "Propose Product Improvement"],
-    buttons: ["Case Study", "Presentation Summary"],
+    buttons: [
+      { label: "Case Study", url: "https://gamma.app/docs/OLA-Share-Adoption-abjwi65aehjksjl" },
+      { label: "Presentation Summary", url: "https://gamma.app/docs/OLA-Share-Adoption-32u823889ng8eav" },
+    ],
   },
   {
     brand: "AI - LEARNING ENGINE",
     title: "AI Powered Personalised Learning Recommendation System",
     summary: "Designed system architecture to improve engagement by 25% and completion by 30%. Combined product thinking with scalable system design for learners, instructors, and admins.",
     tags: ["User Stories", "Functional Requirements", "Non-Functional Requirements", "Core System Design", "Trade-Off Analysis", "Assumptions & Future Planning"],
-    buttons: ["Detailed Analysis", "Presentation Summary", "System Design"],
+    buttons: [
+      { label: "Detailed Analysis", url: "https://gamma.app/docs/AI-Powered-Personalised-Learning-Recommendation-System-d5h8dqgpq13dnsz" },
+      { label: "Presentation Summary", url: "https://gamma.app/docs/Smart-Personalised-Learning-Recommendation-System-edf910zm5govihw" },
+      { label: "System Design", url: "https://app.eraser.io/workspace/16g2zhCGVjCsOAAC6sr7" },
+    ],
   },
   {
     brand: "VitaFit",
     title: "Driving Repeat Usage for VitaFit",
     summary: "Explored retention challenges and identified gaps in motivation. Designed two product features centered around community engagement and gamification to increase repeat usage.",
     tags: ["Product Requirements Document (PRD)", "Visualize Core Flows"],
-    buttons: ["View PRD", "View Lo-fi Flows"],
+    buttons: [
+      { label: "View PRD", url: "https://gamma.app/docs/Driving-Repeat-Usage-for-VitaFit--tuslizkcvduj6fy" },
+      { label: "View Lo-fi Flows", url: "https://player-book-59160978.figma.site/" },
+    ],
   },
   {
     brand: "Apple vs Microsoft",
     title: "Why iPod Won and Zune Failed",
     summary: "Explored one of the most iconic product battles to understand why iPod achieved strong PMF while Zune failed. Focused on user needs, ecosystem design, and strategic decisions.",
     tags: ["Customer Identification", "PMF Signal Scoring", "Strategic Memo to CPO", "PMF Verdict"],
-    buttons: ["Case Study", "Presentation Summary"],
+    buttons: [
+      { label: "Case Study", url: "https://gamma.app/docs/Microsoft-Zune-vs-Apple-iPod-6w5tc6e97xha9bu" },
+      { label: "Presentation Summary", url: "https://gamma.app/docs/Microsoft-Zune-vs-Apple-iPod-xteki5nrc8pzf65" },
+    ],
   },
   {
     brand: "Myntra",
     title: "Enhancing Myntra Experience",
     summary: "Analyzed user pain points in Myntra and developed a product improvement backed by research. Translated insights into a working prototype to showcase a practical solution.",
     tags: ["Identify Problem Area", "Define Constraints", "Validate Problem", "Propose Feature", "User Stories", "Prototype"],
-    buttons: ["Detailed Analysis", "Prototype"],
+    buttons: [
+      { label: "Detailed Analysis", url: "https://gamma.app/docs/Product-Improvement-Challenge-dvdsgo00159fkqu" },
+      { label: "Prototype", url: "https://myntra-truecolor-ai-magic.lovable.app/" },
+    ],
   },
   {
     brand: "Zomato",
     title: "Optimizing User Engagement for Zomato",
     summary: "Defined product direction through clear OKRs for CY2026, followed by funnel and cohort analysis to identify drop off points and provide actionable recommendations.",
     tags: ["Define OKRs for CY2026", "Funnel Analysis", "Cohort Analysis", "Final Deliverables"],
-    buttons: ["Detailed Analysis", "Presentation Summary"],
+    buttons: [
+      { label: "Detailed Analysis", url: "" },
+      { label: "Presentation Summary", url: "" },
+    ],
   },
 ];
 
@@ -161,13 +190,23 @@ const Projects = () => {
                   <div className="flex flex-wrap gap-1.5 px-4 pb-3 pt-1 border-t border-border/30">
                     {project.buttons.map((btn) => (
                       <Button
-                        key={btn}
+                        key={btn.label}
                         variant="ghost"
                         size="sm"
                         className="text-xs h-7 px-2.5 text-primary hover:text-primary hover:bg-primary/10 gap-1"
+                        asChild={!!btn.url}
                       >
-                        <ExternalLink size={11} />
-                        {btn}
+                        {btn.url ? (
+                          <a href={btn.url} target="_blank" rel="noopener noreferrer">
+                            <ExternalLink size={11} />
+                            {btn.label}
+                          </a>
+                        ) : (
+                          <span>
+                            <ExternalLink size={11} />
+                            {btn.label}
+                          </span>
+                        )}
                       </Button>
                     ))}
                   </div>
