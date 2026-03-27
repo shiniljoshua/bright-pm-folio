@@ -9,7 +9,7 @@ const projects = [
     title: "YouTube Premium Growth Strategy",
     summary: "Analyzed the gap between YouTube's massive user base and its Premium adoption. Studied user behavior, identified barriers to upgrade, and proposed product and experience improvements to drive meaningful growth.",
     tags: ["User Research & Questionnaire", "Persona Creation & Problem Definition", "Top 6 Solutions Objective", "Prioritization Using RICE Framework"],
-    buttons: ["Case Study", "Presentation Summary", "Prototype"],
+    buttons: ["Detailed Analysis", "Presentation Summary"],
   },
   {
     brand: "Cookify Me",
