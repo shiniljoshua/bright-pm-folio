@@ -73,7 +73,7 @@ const projects = [
   {
     brand: "VitaFit",
     title: "Driving Repeat Usage for VitaFit",
-    summary: "Explored retention challenges and identified gaps in motivation. Designed two product features centered around community engagement and gamification to increase repeat usage.",
+    summary: "Designed product features for VitaFit, a fitness platform, to improve motivation and retention through community driven and gamified experiences that boost repeat usage.",
     tags: ["Product Requirements Document (PRD)", "Visualize Core Flows"],
     buttons: [
       { label: "View PRD", url: "https://gamma.app/docs/Driving-Repeat-Usage-for-VitaFit--tuslizkcvduj6fy" },
