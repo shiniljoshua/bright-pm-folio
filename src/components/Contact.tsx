@@ -10,7 +10,7 @@ const WhatsAppIcon = ({ size = 20 }: { size?: number }) => (
 const socials = [
   { icon: Linkedin, href: "https://www.linkedin.com/in/shinil-joshua/", label: "LinkedIn" },
   { icon: Github, href: "https://github.com/shiniljoshua", label: "GitHub" },
-  { icon: Mail, href: "mailto:shinil.joshua.mji@gmail.com", label: "Email" },
+  { icon: Mail, href: "https://mail.google.com/mail/?view=cm&fs=1&to=shinil.joshua.mji@gmail.com", label: "Email" },
   { icon: WhatsAppIcon, href: "https://wa.me/919995637445", label: "WhatsApp" },
 ];
 
