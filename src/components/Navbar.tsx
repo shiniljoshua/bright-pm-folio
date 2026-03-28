@@ -28,13 +28,18 @@ const Navbar = () => {
 
   return (
     <nav
-      className={`fixed top-0 left-0 right-0 z-50 transition-all duration-500 ease-in-out ${
-        scrolled ? "bg-background/80 backdrop-blur-xl border-b border-border" : "bg-transparent"
+      className={`fixed top-0 left-0 right-0 z-50 transition-all duration-700 ease-in-out ${
+        scrolled
+          ? "bg-background/70 backdrop-blur-2xl border-b border-border/50 shadow-[0_1px_20px_-6px_rgba(0,0,0,0.05)]"
+          : "bg-transparent"
       }`}
     >
       <div className="container mx-auto max-w-5xl flex items-center justify-between h-16 px-6">
-        <a href="#" className="text-base font-semibold text-foreground tracking-[-0.03em] uppercase" style={{ letterSpacing: '0.12em', fontSize: '0.8rem' }}>
-          Shinil Joshua
+        <a href="#" className="group flex items-center gap-2">
+          <span className="text-foreground font-semibold uppercase" style={{ letterSpacing: '0.12em', fontSize: '0.8rem' }}>
+            Shinil Joshua
+          </span>
+          <span className="w-1.5 h-1.5 rounded-full bg-primary opacity-80 group-hover:scale-150 transition-transform duration-500 ease-in-out" />
         </a>
 
         <div className="hidden md:flex items-center gap-8">
@@ -42,7 +47,7 @@ const Navbar = () => {
             <a
               key={link.label}
               href={link.href}
-              className="text-sm font-medium text-muted-foreground hover:text-foreground transition-all duration-500 ease-in-out"
+              className="text-sm font-medium text-muted-foreground hover:text-foreground transition-all duration-500 ease-in-out relative after:content-[''] after:absolute after:bottom-[-4px] after:left-0 after:w-0 after:h-[1.5px] after:bg-primary/40 after:transition-all after:duration-500 after:ease-in-out hover:after:w-full"
             >
               {link.label}
             </a>
@@ -62,7 +67,7 @@ const Navbar = () => {
       </div>
 
       {open && (
-        <div className="md:hidden bg-background/95 backdrop-blur-xl border-b border-border px-6 pb-4 space-y-3">
+        <div className="md:hidden bg-background/95 backdrop-blur-2xl border-b border-border px-6 pb-4 space-y-3">
           {navLinks.map((link) => (
             <a
               key={link.label}

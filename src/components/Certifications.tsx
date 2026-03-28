@@ -50,11 +50,18 @@ const Certifications = () => {
   const visibleTools = showAll ? tools : tools.slice(0, VISIBLE_COUNT);
 
   return (
-    <section id="skills" className="section-padding">
+    <section id="skills" className="section-padding relative" style={{ background: 'hsl(210 40% 98.5%)' }}>
       <div
         ref={ref}
         className={`container mx-auto max-w-5xl transition-all duration-700 ${isVisible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-6"}`}
       >
+        <div className="inline-flex items-center gap-2 mb-3 justify-center w-full">
+          <span className="w-8 h-px bg-primary/40" />
+          <p className="text-primary font-semibold tracking-widest uppercase text-xs">
+            Expertise
+          </p>
+          <span className="w-8 h-px bg-primary/40" />
+        </div>
         <h2 className="text-3xl md:text-4xl font-bold text-foreground mb-14 text-center">
           Certifications & Tools
         </h2>
@@ -64,8 +71,8 @@ const Certifications = () => {
           <h3 className="text-xs font-semibold uppercase tracking-widest text-muted-foreground/50 mb-6">Certifications</h3>
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
             {certifications.map((cert) => (
-              <div key={cert.name} className="card-portfolio flex items-center gap-4">
-                <div className="w-1.5 h-1.5 rounded-full bg-primary shrink-0" />
+              <div key={cert.name} className="card-portfolio flex items-center gap-4 group">
+                <div className="w-2 h-2 rounded-full bg-primary/60 shrink-0 group-hover:bg-primary group-hover:shadow-[0_0_8px_2px_hsl(var(--primary)/0.3)] transition-all duration-500 ease-in-out" />
                 <div>
                   <p className="font-semibold text-foreground">{cert.name}</p>
                   <p className="text-sm text-muted-foreground">{cert.org}</p>
@@ -80,8 +87,10 @@ const Certifications = () => {
           <h3 className="text-xs font-semibold uppercase tracking-widest text-muted-foreground/50 mb-6">Product Tools</h3>
           <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-6 gap-4">
             {visibleTools.map((tool) => (
-              <div key={tool.name} className="card-portfolio flex flex-col items-center gap-3 py-6">
-                <tool.icon size={20} className="text-muted-foreground" />
+              <div key={tool.name} className="card-portfolio flex flex-col items-center gap-3 py-6 group cursor-default">
+                <div className="w-10 h-10 rounded-xl bg-primary/[0.06] flex items-center justify-center group-hover:bg-primary/[0.1] transition-all duration-500 ease-in-out">
+                  <tool.icon size={18} className="text-muted-foreground group-hover:text-primary transition-colors duration-500 ease-in-out" />
+                </div>
                 <p className="text-sm font-medium text-foreground">{tool.name}</p>
               </div>
             ))}
@@ -89,10 +98,12 @@ const Certifications = () => {
           <div className="flex justify-center mt-8">
             <button
               onClick={() => setShowAll(!showAll)}
-              className="flex items-center gap-2 text-sm font-medium text-muted-foreground hover:text-foreground transition-all duration-500 ease-in-out"
+              className="flex items-center gap-2 text-sm font-medium text-muted-foreground hover:text-foreground transition-all duration-500 ease-in-out group"
             >
               {showAll ? "Show Less" : `Show All ${tools.length} Tools`}
-              {showAll ? <ChevronUp size={16} /> : <ChevronDown size={16} />}
+              <span className="transition-transform duration-300 ease-in-out">
+                {showAll ? <ChevronUp size={16} /> : <ChevronDown size={16} />}
+              </span>
             </button>
           </div>
         </div>
