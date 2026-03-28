@@ -17,7 +17,7 @@ const Hero = () => {
     <section className="relative min-h-[85vh] flex items-center px-6 md:px-8 overflow-hidden gradient-mesh-hero" style={{ paddingTop: "8rem", paddingBottom: "6rem" }}>
       {/* Floating orbs */}
       <div className="absolute top-20 right-[15%] w-72 h-72 bg-primary/[0.04] orb" />
-      <div className="absolute bottom-32 left-[10%] w-56 h-56 bg-primary/[0.03] orb" style={{ animationDelay: '-7s' }} />
+      <div className="absolute bottom-32 left-[10%] w-56 h-56 bg-primary/[0.03] orb" />
 
       {/* Subtle grid pattern */}
       <div className="absolute inset-0 opacity-[0.015]" style={{
