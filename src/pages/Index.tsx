@@ -7,7 +7,7 @@ import Certifications from "@/components/Certifications";
 import Contact from "@/components/Contact";
 
 const Index = () => (
-  <div className="min-h-screen bg-background grain-overlay">
+  <div className="min-h-screen bg-background">
     <Navbar />
     <Hero />
     <About />

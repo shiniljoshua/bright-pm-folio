@@ -2,7 +2,7 @@
 @tailwind components;
 @tailwind utilities;
 
-@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,600;1,400;1,600&display=swap');
+/* Fonts loaded via <link> in index.html for performance */
 
 @layer base {
   :root {
@@ -146,19 +146,7 @@
     @apply w-full;
   }
 
-  /* Grain texture overlay */
-  .grain-overlay::before {
-    content: '';
-    position: fixed;
-    top: 0;
-    left: 0;
-    width: 100%;
-    height: 100%;
-    opacity: 0.025;
-    pointer-events: none;
-    z-index: 100;
-    background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)'/%3E%3C/svg%3E");
-  }
+  /* Grain overlay removed for performance */
 
   /* Premium gradient mesh backgrounds */
   .gradient-mesh-hero {
@@ -174,26 +162,15 @@
       radial-gradient(ellipse 70% 50% at 100% 50%, hsl(260 100% 60% / 0.02), transparent);
   }
 
-  /* Floating orb animation */
-  @keyframes float {
-    0%, 100% { transform: translate(0, 0) scale(1); }
-    33% { transform: translate(30px, -20px) scale(1.05); }
-    66% { transform: translate(-20px, 15px) scale(0.95); }
-  }
-
+  /* Static decorative orb — no animation for performance */
   .orb {
-    animation: float 20s ease-in-out infinite;
     border-radius: 50%;
     filter: blur(80px);
     pointer-events: none;
+    will-change: auto;
   }
 
-  /* Shimmer effect for premium feel */
-  @keyframes shimmer {
-    0% { background-position: -200% 0; }
-    100% { background-position: 200% 0; }
-  }
-
+  /* Static shimmer line — no animation for performance */
   .shimmer-line {
     background: linear-gradient(
       90deg,
@@ -201,7 +178,5 @@
       hsl(var(--primary) / 0.08) 50%,
       hsl(var(--border)) 100%
     );
-    background-size: 200% 100%;
-    animation: shimmer 8s ease-in-out infinite;
   }
 }
