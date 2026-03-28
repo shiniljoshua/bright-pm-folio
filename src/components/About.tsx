@@ -29,7 +29,7 @@ const About = () => {
             <div className="h-full rounded-2xl overflow-hidden border border-border relative group shadow-[0_8px_40px_-12px_rgba(0,0,0,0.08)]">
               <img
                 src={profilePhoto}
-                alt="Professional portrait"
+                 loading="lazy"
                 className="w-full h-full object-cover object-top transition-transform duration-700 ease-in-out group-hover:scale-[1.03]"
               />
               {/* Subtle overlay on hover */}
