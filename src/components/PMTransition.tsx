@@ -49,8 +49,8 @@ const PMTransition = () => {
         <h2 className="text-3xl md:text-4xl font-bold text-foreground mb-4 text-center">
           My PM Transition
         </h2>
-        <p className="text-muted-foreground text-center mb-16 max-w-2xl mx-auto">
-          From firefighting production incidents to building products users love.
+        <p className="text-sm text-muted-foreground text-center mb-16 max-w-2xl mx-auto">
+          7+ years of technical firefighting meets a new mission. By blending operational grit with AI-driven strategy, my simple wish is to build the products people genuinely trust.
         </p>
 
         <div className="grid grid-cols-1 md:grid-cols-3 gap-10 relative">
