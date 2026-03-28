@@ -102,11 +102,18 @@ const Projects = () => {
   const [expandedIndex, setExpandedIndex] = useState<number | null>(null);
 
   return (
-    <section id="projects" className="section-padding">
+    <section id="projects" className="section-padding relative gradient-mesh-section">
       <div
         ref={ref}
         className={`container mx-auto max-w-6xl transition-all duration-700 ${isVisible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-6"}`}
       >
+        <div className="inline-flex items-center gap-2 mb-3 justify-center w-full">
+          <span className="w-8 h-px bg-primary/40" />
+          <p className="text-primary font-semibold tracking-widest uppercase text-xs">
+            Portfolio
+          </p>
+          <span className="w-8 h-px bg-primary/40" />
+        </div>
         <h2 className="text-3xl md:text-4xl font-bold text-foreground mb-4 text-center">
           Project Gallery
         </h2>
@@ -118,10 +125,10 @@ const Projects = () => {
           {projects.map((project, index) => (
             <div
               key={project.title}
-              className={`self-start rounded-xl overflow-hidden flex flex-col border border-border bg-background/60 backdrop-blur-sm transition-all duration-500 ease-in-out hover:shadow-xl hover:-translate-y-1 ${isVisible ? `animate-stagger-${Math.min(index + 1, 9)}` : "opacity-0"}`}
+              className={`self-start rounded-2xl overflow-hidden flex flex-col border border-border/80 bg-background/60 backdrop-blur-sm transition-all duration-500 ease-in-out hover:shadow-[0_20px_60px_-12px_rgba(0,0,0,0.08)] hover:-translate-y-1 hover:border-primary/10 ${isVisible ? `animate-stagger-${Math.min(index + 1, 9)}` : "opacity-0"}`}
             >
               {/* Brand title card header */}
-              <div className="px-5 py-5 border-b border-border flex items-center justify-center min-h-[60px]">
+              <div className="px-5 py-5 border-b border-border/60 flex items-center justify-center min-h-[60px] bg-muted/20">
                 <h3 className="text-sm font-bold text-foreground text-center tracking-widest uppercase">
                   {project.brand}
                 </h3>
@@ -145,10 +152,12 @@ const Projects = () => {
               <div className="px-5 pb-3">
                 <button
                   onClick={() => setExpandedIndex(prev => prev === index ? null : index)}
-                  className="flex items-center gap-1.5 text-xs font-medium text-muted-foreground hover:text-foreground transition-all duration-500 ease-in-out"
+                  className="flex items-center gap-1.5 text-xs font-medium text-muted-foreground hover:text-foreground transition-all duration-500 ease-in-out group"
                 >
                   {expandedIndex === index ? "Hide Details" : "View Details"}
-                  {expandedIndex === index ? <ChevronUp size={14} /> : <ChevronDown size={14} />}
+                  <span className="transition-transform duration-300 ease-in-out">
+                    {expandedIndex === index ? <ChevronUp size={14} /> : <ChevronDown size={14} />}
+                  </span>
                 </button>
               </div>
 
@@ -163,7 +172,7 @@ const Projects = () => {
                       {project.tags.map((tag) => (
                         <span
                           key={tag}
-                          className="inline-block text-[10px] font-medium px-2.5 py-1 rounded-full uppercase tracking-wide bg-muted text-muted-foreground/60"
+                          className="inline-block text-[10px] font-medium px-2.5 py-1 rounded-full uppercase tracking-wide bg-primary/[0.05] text-primary/70 border border-primary/10"
                         >
                           {tag}
                         </span>
@@ -171,7 +180,7 @@ const Projects = () => {
                     </div>
                   </div>
 
-                  <div className="flex flex-col gap-1 px-5 pb-4 pt-2 border-t border-border">
+                  <div className="flex flex-col gap-1 px-5 pb-4 pt-2 border-t border-border/60">
                     {project.buttons.map((btn) => (
                       btn.url ? (
                         <a

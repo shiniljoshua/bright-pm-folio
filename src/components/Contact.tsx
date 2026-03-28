@@ -23,8 +23,18 @@ const Contact = () => {
   };
 
   return (
-    <footer id="contact" className="section-padding border-t border-border">
-      <div className="container mx-auto max-w-3xl text-center">
+    <footer id="contact" className="section-padding border-t border-border/50 relative overflow-hidden">
+      {/* Subtle gradient */}
+      <div className="absolute inset-0 gradient-mesh-hero opacity-50" />
+
+      <div className="container mx-auto max-w-3xl text-center relative z-10">
+        <div className="inline-flex items-center gap-2 mb-3">
+          <span className="w-8 h-px bg-primary/40" />
+          <p className="text-primary font-semibold tracking-widest uppercase text-xs">
+            Get in Touch
+          </p>
+          <span className="w-8 h-px bg-primary/40" />
+        </div>
         <h2 className="text-3xl md:text-4xl font-bold text-foreground mb-4">
           Let's Connect
         </h2>
@@ -44,13 +54,17 @@ const Contact = () => {
               target="_blank"
               rel="noopener noreferrer"
               aria-label={s.label}
-              className="w-12 h-12 rounded-full border border-border flex items-center justify-center text-muted-foreground hover:text-foreground hover:border-foreground/30 transition-all duration-500 ease-in-out"
+              className="w-12 h-12 rounded-full border border-border flex items-center justify-center text-muted-foreground hover:text-primary hover:border-primary/30 hover:shadow-[0_0_20px_-4px_hsl(var(--primary)/0.2)] transition-all duration-500 ease-in-out"
             >
               <s.icon size={20} />
             </a>
           ))}
         </div>
-        <p className="text-xs text-muted-foreground mt-14">
+
+        {/* Divider */}
+        <div className="mt-14 mb-6 mx-auto w-12 h-px shimmer-line" />
+
+        <p className="text-xs text-muted-foreground">
           © {new Date().getFullYear()} Shinil Joshua. Built with care.
         </p>
       </div>
