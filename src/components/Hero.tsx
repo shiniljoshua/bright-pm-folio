@@ -20,7 +20,7 @@ const Hero = () => {
       <div className="absolute bottom-32 left-[10%] w-56 h-56 bg-primary/[0.03] orb" />
 
       {/* Subtle grid pattern */}
-      <div className="absolute inset-0 opacity-[0.015]" style={{
+      <div className="absolute inset-0 opacity-[0.04]" style={{
         backgroundImage: `linear-gradient(hsl(var(--foreground)) 1px, transparent 1px), linear-gradient(90deg, hsl(var(--foreground)) 1px, transparent 1px)`,
         backgroundSize: '80px 80px'
       }} />
