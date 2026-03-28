@@ -166,8 +166,7 @@ const Projects = () => {
               <div className={`h-1 w-full bg-gradient-to-r ${project.accent} opacity-0 group-hover:opacity-100 transition-opacity duration-500`} />
 
               {/* Brand title card header */}
-              <div className="px-6 py-5 border-b border-border/40 flex items-center gap-3 min-h-[60px] bg-muted/10">
-                <span className={`w-2 h-2 rounded-full ${project.dotColor} shrink-0 opacity-70 group-hover:opacity-100 transition-opacity duration-500`} />
+              <div className="px-6 py-5 border-b border-border/40 min-h-[60px] bg-muted/10">
                 <h3 className="text-sm font-bold text-foreground tracking-wide">
                   {project.brand}
                 </h3>
