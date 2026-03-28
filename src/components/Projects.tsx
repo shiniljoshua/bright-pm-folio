@@ -12,6 +12,9 @@ const projects = [
       { label: "Detailed Analysis", url: "https://gamma.app/docs/YouTube-Premium-Growth-Strategy-dzhxa658sjlyyia" },
       { label: "Presentation Summary", url: "https://gamma.app/docs/YouTube-Premium-Growth-Strategy-hu2r7oygwno6rqa" },
     ],
+    accent: "from-red-500/10 to-red-600/5",
+    accentBorder: "group-hover:border-red-500/20",
+    dotColor: "bg-red-500",
   },
   {
     brand: "Cookify Me",
@@ -23,6 +26,9 @@ const projects = [
       { label: "Presentation Summary", url: "https://gamma.app/docs/Cookify-Me-AI-Powered-Meal-Planning-App-lpgb3hhnsosgiib" },
       { label: "Prototype", url: "https://cookifyme.lovable.app/" },
     ],
+    accent: "from-emerald-500/10 to-emerald-600/5",
+    accentBorder: "group-hover:border-emerald-500/20",
+    dotColor: "bg-emerald-500",
   },
   {
     brand: "Zepto",
@@ -33,6 +39,9 @@ const projects = [
       { label: "Market Research & Competitor Analysis", url: "https://gamma.app/docs/Zepto-Pet-Salon-on-Wheels-Initiative-bdc1tucw6203h0a" },
       { label: "User Interviews & Behavioural Research", url: "https://gamma.app/docs/Zepto-Pet-Salon-on-Wheels-Initiative-1g8xehn8pf3cexs" },
     ],
+    accent: "from-violet-500/10 to-violet-600/5",
+    accentBorder: "group-hover:border-violet-500/20",
+    dotColor: "bg-violet-500",
   },
   {
     brand: "Ola",
@@ -43,6 +52,9 @@ const projects = [
       { label: "Case Study", url: "https://gamma.app/docs/OLA-Share-Adoption-abjwi65aehjksjl" },
       { label: "Presentation Summary", url: "https://gamma.app/docs/OLA-Share-Adoption-32u823889ng8eav" },
     ],
+    accent: "from-amber-500/10 to-amber-600/5",
+    accentBorder: "group-hover:border-amber-500/20",
+    dotColor: "bg-amber-500",
   },
   {
     brand: "AI - LEARNING ENGINE",
@@ -54,6 +66,9 @@ const projects = [
       { label: "Presentation Summary", url: "https://gamma.app/docs/Smart-Personalised-Learning-Recommendation-System-edf910zm5govihw" },
       { label: "System Design", url: "https://app.eraser.io/workspace/16g2zhCGVjCsOAAC6sr7" },
     ],
+    accent: "from-cyan-500/10 to-cyan-600/5",
+    accentBorder: "group-hover:border-cyan-500/20",
+    dotColor: "bg-cyan-500",
   },
   {
     brand: "VitaFit",
@@ -64,6 +79,9 @@ const projects = [
       { label: "View PRD", url: "https://gamma.app/docs/Driving-Repeat-Usage-for-VitaFit--tuslizkcvduj6fy" },
       { label: "View Lo-fi Flows", url: "https://player-book-59160978.figma.site/" },
     ],
+    accent: "from-rose-500/10 to-rose-600/5",
+    accentBorder: "group-hover:border-rose-500/20",
+    dotColor: "bg-rose-500",
   },
   {
     brand: "Apple vs Microsoft",
@@ -74,6 +92,9 @@ const projects = [
       { label: "Case Study", url: "https://gamma.app/docs/Microsoft-Zune-vs-Apple-iPod-6w5tc6e97xha9bu" },
       { label: "Presentation Summary", url: "https://gamma.app/docs/Microsoft-Zune-vs-Apple-iPod-xteki5nrc8pzf65" },
     ],
+    accent: "from-slate-500/10 to-slate-600/5",
+    accentBorder: "group-hover:border-slate-500/20",
+    dotColor: "bg-slate-500",
   },
   {
     brand: "Myntra",
@@ -84,6 +105,9 @@ const projects = [
       { label: "Detailed Analysis", url: "https://gamma.app/docs/Product-Improvement-Challenge-dvdsgo00159fkqu" },
       { label: "Prototype", url: "https://myntra-truecolor-ai-magic.lovable.app/" },
     ],
+    accent: "from-pink-500/10 to-pink-600/5",
+    accentBorder: "group-hover:border-pink-500/20",
+    dotColor: "bg-pink-500",
   },
   {
     brand: "Zomato",
@@ -94,6 +118,9 @@ const projects = [
       { label: "Detailed Analysis", url: "" },
       { label: "Presentation Summary", url: "" },
     ],
+    accent: "from-red-600/10 to-orange-500/5",
+    accentBorder: "group-hover:border-red-600/20",
+    dotColor: "bg-red-600",
   },
 ];
 
@@ -102,10 +129,18 @@ const Projects = () => {
   const [expandedIndex, setExpandedIndex] = useState<number | null>(null);
 
   return (
-    <section id="projects" className="section-padding relative gradient-mesh-section">
+    <section id="projects" className="section-padding relative overflow-hidden">
+      {/* Premium background pattern */}
+      <div className="absolute inset-0 opacity-[0.015]" style={{
+        backgroundImage: `radial-gradient(circle at 1px 1px, hsl(var(--foreground)) 1px, transparent 0)`,
+        backgroundSize: '32px 32px',
+      }} />
+      <div className="absolute top-0 left-0 w-96 h-96 rounded-full bg-primary/[0.03] blur-[120px] -translate-x-1/2 -translate-y-1/2" />
+      <div className="absolute bottom-0 right-0 w-80 h-80 rounded-full bg-accent/[0.03] blur-[100px] translate-x-1/3 translate-y-1/3" />
+
       <div
         ref={ref}
-        className={`container mx-auto max-w-6xl transition-all duration-700 ${isVisible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-6"}`}
+        className={`container mx-auto max-w-6xl relative z-10 transition-all duration-700 ${isVisible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-6"}`}
       >
         <div className="inline-flex items-center gap-2 mb-3 justify-center w-full">
           <span className="w-8 h-px bg-primary/40" />
@@ -121,40 +156,47 @@ const Projects = () => {
           A showcase of solutions crafted through research, strategy, and execution.
         </p>
 
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
           {projects.map((project, index) => (
             <div
               key={project.title}
-              className={`self-start rounded-2xl overflow-hidden flex flex-col border border-border/80 bg-background/60 backdrop-blur-sm transition-all duration-500 ease-in-out hover:shadow-[0_20px_60px_-12px_rgba(0,0,0,0.08)] hover:-translate-y-1 hover:border-primary/10 ${isVisible ? `animate-stagger-${Math.min(index + 1, 9)}` : "opacity-0"}`}
+              className={`group self-start rounded-2xl overflow-hidden flex flex-col border border-border/60 bg-background/80 backdrop-blur-md transition-all duration-500 ease-in-out hover:shadow-[0_24px_80px_-16px_rgba(0,0,0,0.1)] hover:-translate-y-2 ${project.accentBorder} ${isVisible ? `animate-stagger-${Math.min(index + 1, 9)}` : "opacity-0"}`}
             >
+              {/* Accent gradient stripe at top */}
+              <div className={`h-1 w-full bg-gradient-to-r ${project.accent} opacity-0 group-hover:opacity-100 transition-opacity duration-500`} />
+
               {/* Brand title card header */}
-              <div className="px-5 py-5 border-b border-border/60 flex items-center justify-center min-h-[60px] bg-muted/20">
-                <h3 className="text-sm font-bold text-foreground text-center tracking-widest uppercase">
+              <div className="px-6 py-5 border-b border-border/40 flex items-center gap-3 min-h-[60px] bg-muted/10">
+                <span className={`w-2 h-2 rounded-full ${project.dotColor} shrink-0 opacity-70 group-hover:opacity-100 transition-opacity duration-500`} />
+                <h3 className="text-sm font-bold text-foreground tracking-widest uppercase">
                   {project.brand}
                 </h3>
               </div>
 
               {/* Subtitle */}
-              <div className="px-5 pt-4 pb-1">
-                <p className="text-xs font-semibold text-primary tracking-wide">
+              <div className="px-6 pt-4 pb-1">
+                <p className="text-xs font-semibold text-primary/80 tracking-wide leading-relaxed">
                   {project.title}
                 </p>
               </div>
 
               {/* Summary */}
-              <div className="px-5 pt-2 pb-3 flex-1">
+              <div className="px-6 pt-2 pb-4 flex-1">
                 <p className="text-sm text-muted-foreground leading-relaxed">
                   {project.summary}
                 </p>
               </div>
 
               {/* Toggle button */}
-              <div className="px-5 pb-3">
+              <div className="px-6 pb-4">
                 <button
                   onClick={() => setExpandedIndex(prev => prev === index ? null : index)}
-                  className="flex items-center gap-1.5 text-xs font-medium text-muted-foreground hover:text-foreground transition-all duration-500 ease-in-out group"
+                  className="flex items-center gap-1.5 text-xs font-semibold text-muted-foreground/70 hover:text-foreground transition-all duration-500 ease-in-out group/btn"
                 >
-                  {expandedIndex === index ? "Hide Details" : "View Details"}
+                  <span className="relative">
+                    {expandedIndex === index ? "Hide Details" : "View Details"}
+                    <span className="absolute bottom-0 left-0 w-0 h-px bg-foreground group-hover/btn:w-full transition-all duration-300" />
+                  </span>
                   <span className="transition-transform duration-300 ease-in-out">
                     {expandedIndex === index ? <ChevronUp size={14} /> : <ChevronDown size={14} />}
                   </span>
@@ -164,7 +206,7 @@ const Projects = () => {
               {/* Expandable: Process + Buttons */}
               {expandedIndex === index && (
                 <div className="animate-in fade-in slide-in-from-top-2 duration-300">
-                  <div className="px-5 pb-3">
+                  <div className="px-6 pb-4">
                     <p className="text-[10px] font-semibold text-muted-foreground/50 mb-3 uppercase tracking-[0.15em]">
                       Process
                     </p>
@@ -180,7 +222,7 @@ const Projects = () => {
                     </div>
                   </div>
 
-                  <div className="flex flex-col gap-1 px-5 pb-4 pt-2 border-t border-border/60">
+                  <div className="flex flex-col gap-1.5 px-6 pb-5 pt-3 border-t border-border/40">
                     {project.buttons.map((btn) => (
                       btn.url ? (
                         <a
