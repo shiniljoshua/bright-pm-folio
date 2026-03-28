@@ -59,7 +59,7 @@ const projects = [
   {
     brand: "AI - LEARNING ENGINE",
     title: "AI Powered Personalised Learning Recommendation System",
-    summary: "Designed system architecture to improve engagement by 25% and completion by 30%. Combined product thinking with scalable system design for learners, instructors, and admins.",
+    summary: "Designed an AI personalised learning recommendation system to boost engagement by 25%, completion by 30%, and satisfaction by 20% through scalable system design.",
     tags: ["User Stories", "Functional Requirements", "Non-Functional Requirements", "Core System Design", "Trade-Off Analysis", "Assumptions & Future Planning"],
     buttons: [
       { label: "Detailed Analysis", url: "https://gamma.app/docs/AI-Powered-Personalised-Learning-Recommendation-System-d5h8dqgpq13dnsz" },
