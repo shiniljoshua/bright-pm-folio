@@ -54,8 +54,6 @@ const PMTransition = () => {
         </p>
 
         <div className="grid grid-cols-1 md:grid-cols-3 gap-10 relative">
-          {/* Timeline connector line (desktop only) */}
-          <div className="hidden md:block absolute top-[3.5rem] left-[16.67%] right-[16.67%] h-px shimmer-line" />
 
           {panels.map((panel, i) => (
             <div key={panel.title} className="flex flex-col items-center text-center group">
