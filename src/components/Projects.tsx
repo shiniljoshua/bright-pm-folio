@@ -26,7 +26,7 @@ const projects = [
   },
   {
     brand: "Zepto",
-    title: "Product Discovery: Pet Salon on Wheels",
+    title: "Product Discovery, Market & User Research : Pet Salon on Wheels",
     summary: "Evaluated a new growth opportunity for Zepto by exploring expansion into the pet care segment. Defined a strategy to drive user engagement, build brand recall, and increase repeat purchases.",
     tags: ["Market Research & Competitor Analysis", "User Interviews & Insights"],
     buttons: [
