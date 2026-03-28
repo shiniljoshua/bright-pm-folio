@@ -36,7 +36,7 @@ const Navbar = () => {
     >
       <div className="container mx-auto max-w-5xl flex items-center justify-between h-16 px-6">
         <a href="#" className="group flex items-center gap-2">
-          <span className="text-foreground font-semibold uppercase" style={{ letterSpacing: '0.12em', fontSize: '0.8rem' }}>
+          <span className="text-foreground font-semibold uppercase" style={{ letterSpacing: '0.12em', fontSize: '1.05rem' }}>
             Shinil Joshua
           </span>
           <span className="w-1.5 h-1.5 rounded-full bg-primary opacity-80 group-hover:scale-150 transition-transform duration-500 ease-in-out" />
