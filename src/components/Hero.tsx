@@ -42,7 +42,7 @@ const Hero = () => {
           className="text-base md:text-lg text-muted-foreground max-w-3xl mx-auto mb-10 animate-fade-up"
           style={{ animationDelay: "0.2s", lineHeight: 1.8 }}
         >
-          7+ years of technical firefighting meets a new mission. By blending operational grit with AI-driven strategy, my simple wish is to build the products people genuinely trust.
+          7+ years of technical firefighting meets a new mission. By blending operational grit with AI-driven strategy, my simple mission is to build the products people genuinely trust.
         </p>
 
         {/* Quote */}
