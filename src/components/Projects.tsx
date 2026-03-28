@@ -57,7 +57,7 @@ const projects = [
     dotColor: "bg-amber-500",
   },
   {
-    brand: "AI - LEARNING ENGINE",
+    brand: "AI - Learning Engine",
     title: "AI Powered Personalised Learning Recommendation System",
     summary: "Designed an AI personalised learning recommendation system to boost engagement by 25%, completion by 30%, and satisfaction by 20% through scalable system design.",
     tags: ["User Stories", "Functional Requirements", "Non-Functional Requirements", "Core System Design", "Trade-Off Analysis", "Assumptions & Future Planning"],
