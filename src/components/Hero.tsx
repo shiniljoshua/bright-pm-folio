@@ -26,7 +26,7 @@ const Hero = () => {
         >
           A simple wish{" "}
           <span className="text-primary">building products people love</span>
-          <span className="text-primary" style={{ fontSize: '1.3em' }}>.</span>
+          <span className="text-primary" style={{ fontSize: '0.6em', verticalAlign: '0.15em', marginLeft: '0.1em' }}>●</span>
         </h1>
         <p
           className="text-lg md:text-xl text-muted-foreground max-w-2xl mx-auto mb-10 animate-fade-up"
