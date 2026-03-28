@@ -214,7 +214,7 @@ const Projects = () => {
                       {project.tags.map((tag) => (
                         <span
                           key={tag}
-                          className="inline-block text-[10px] font-medium px-2.5 py-1 rounded-full uppercase tracking-wide bg-primary/[0.05] text-primary/70 border border-primary/10"
+                          className="inline-block text-[9px] font-medium px-2 py-0.5 rounded-full tracking-wide bg-primary/[0.05] text-primary/70 border border-primary/10"
                         >
                           {tag}
                         </span>
