@@ -33,7 +33,7 @@ const Navbar = () => {
       }`}
     >
       <div className="container mx-auto max-w-5xl flex items-center justify-between h-16 px-6">
-        <a href="#" className="text-base font-bold text-foreground tracking-tight">
+        <a href="#" className="text-base font-semibold text-foreground tracking-[-0.03em] uppercase" style={{ letterSpacing: '0.12em', fontSize: '0.8rem' }}>
           Shinil Joshua
         </a>
 
