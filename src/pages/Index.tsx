@@ -1,20 +1,36 @@
+import { lazy, Suspense } from "react";
 import Navbar from "@/components/Navbar";
 import Hero from "@/components/Hero";
-import About from "@/components/About";
-import PMTransition from "@/components/PMTransition";
-import Projects from "@/components/Projects";
-import Certifications from "@/components/Certifications";
-import Contact from "@/components/Contact";
+
+const About = lazy(() => import("@/components/About"));
+const PMTransition = lazy(() => import("@/components/PMTransition"));
+const Projects = lazy(() => import("@/components/Projects"));
+const Certifications = lazy(() => import("@/components/Certifications"));
+const Contact = lazy(() => import("@/components/Contact"));
+
+const SectionFallback = () => (
+  <div className="min-h-[200px]" />
+);
 
 const Index = () => (
   <div className="min-h-screen bg-background">
     <Navbar />
     <Hero />
-    <About />
-    <PMTransition />
-    <Projects />
-    <Certifications />
-    <Contact />
+    <Suspense fallback={<SectionFallback />}>
+      <About />
+    </Suspense>
+    <Suspense fallback={<SectionFallback />}>
+      <PMTransition />
+    </Suspense>
+    <Suspense fallback={<SectionFallback />}>
+      <Projects />
+    </Suspense>
+    <Suspense fallback={<SectionFallback />}>
+      <Certifications />
+    </Suspense>
+    <Suspense fallback={<SectionFallback />}>
+      <Contact />
+    </Suspense>
   </div>
 );
 
