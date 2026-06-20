@@ -9,9 +9,9 @@ const projects = [
     summary: "A full-stack PM case study on fixing Suno AI's India retention crisis using 371 data points, proposing two product initiatives targeting 45% Month-2 retention, 12% conversion, and ₹54.3Cr ARR.",
     tags: ["User Research", "Product Strategy", "Prototyping", "GTM & Metrics"],
     buttons: [
-      { label: "Detailed Analysis", url: "" },
-      { label: "Presentation Summary", url: "" },
-      { label: "Prototype", url: "" },
+      { label: "Detailed Analysis", url: "https://heyzine.com/flip-book/6ede998f2e.html#page/1" },
+      { label: "Presentation Summary", url: "https://heyzine.com/flip-book/8816d589d7.html" },
+      { label: "Prototype", url: "https://prototype-shinil-suno.lovable.app/" },
     ],
     accent: "from-orange-500/10 to-amber-600/5",
     accentBorder: "group-hover:border-orange-500/20",
