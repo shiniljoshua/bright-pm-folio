@@ -4,6 +4,20 @@ import { ExternalLink, ChevronDown, ChevronUp } from "lucide-react";
 
 const projects = [
   {
+    brand: "Suno AI",
+    title: "Creator Retention & India Monetization Strategy",
+    summary: "A full-stack PM case study on fixing Suno AI's India retention crisis using 371 data points, proposing two product initiatives targeting 45% Month-2 retention, 12% conversion, and ₹54.3Cr ARR.",
+    tags: ["User Research", "Product Strategy", "Prototyping", "GTM & Metrics"],
+    buttons: [
+      { label: "Detailed Analysis", url: "" },
+      { label: "Presentation Summary", url: "" },
+      { label: "Prototype", url: "" },
+    ],
+    accent: "from-orange-500/10 to-amber-600/5",
+    accentBorder: "group-hover:border-orange-500/20",
+    dotColor: "bg-orange-500",
+  },
+  {
     brand: "YouTube",
     title: "YouTube Premium Growth Strategy",
     summary: "Analyzed the gap between YouTube's massive user base and its Premium adoption. Studied user behavior, identified barriers to upgrade, and proposed product and experience improvements to drive meaningful growth.",
