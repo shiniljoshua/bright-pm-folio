@@ -4,6 +4,20 @@ import { ExternalLink, ChevronDown, ChevronUp } from "lucide-react";
 
 const projects = [
   {
+    brand: "Suno AI",
+    title: "Creator Retention & India Monetization Strategy",
+    summary: "A full-stack PM case study on fixing Suno AI's India retention crisis using 371 data points, proposing two product initiatives targeting 45% Month-2 retention, 12% conversion, and ₹54.3Cr ARR.",
+    tags: ["User Research", "Product Strategy", "Prototyping", "GTM & Metrics"],
+    buttons: [
+      { label: "Detailed Analysis", url: "" },
+      { label: "Presentation Summary", url: "" },
+      { label: "Prototype", url: "" },
+    ],
+    accent: "from-orange-500/10 to-amber-600/5",
+    accentBorder: "group-hover:border-orange-500/20",
+    dotColor: "bg-orange-500",
+  },
+  {
     brand: "YouTube",
     title: "YouTube Premium Growth Strategy",
     summary: "Analyzed the gap between YouTube's massive user base and its Premium adoption. Studied user behavior, identified barriers to upgrade, and proposed product and experience improvements to drive meaningful growth.",
@@ -108,19 +122,6 @@ const projects = [
     accent: "from-pink-500/10 to-pink-600/5",
     accentBorder: "group-hover:border-pink-500/20",
     dotColor: "bg-pink-500",
-  },
-  {
-    brand: "Zomato",
-    title: "Optimizing User Engagement for Zomato",
-    summary: "Defined product direction through clear OKRs for CY2026, followed by funnel and cohort analysis to identify drop off points and provide actionable recommendations.",
-    tags: ["Define OKRs for CY2026", "Funnel Analysis", "Cohort Analysis", "Final Deliverables"],
-    buttons: [
-      { label: "Detailed Analysis", url: "" },
-      { label: "Presentation Summary", url: "" },
-    ],
-    accent: "from-red-600/10 to-orange-500/5",
-    accentBorder: "group-hover:border-red-600/20",
-    dotColor: "bg-red-600",
   },
 ];
 
