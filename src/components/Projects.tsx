@@ -123,19 +123,6 @@ const projects = [
     accentBorder: "group-hover:border-pink-500/20",
     dotColor: "bg-pink-500",
   },
-  {
-    brand: "Zomato",
-    title: "Optimizing User Engagement for Zomato",
-    summary: "Defined product direction through clear OKRs for CY2026, followed by funnel and cohort analysis to identify drop off points and provide actionable recommendations.",
-    tags: ["Define OKRs for CY2026", "Funnel Analysis", "Cohort Analysis", "Final Deliverables"],
-    buttons: [
-      { label: "Detailed Analysis", url: "" },
-      { label: "Presentation Summary", url: "" },
-    ],
-    accent: "from-red-600/10 to-orange-500/5",
-    accentBorder: "group-hover:border-red-600/20",
-    dotColor: "bg-red-600",
-  },
 ];
 
 const Projects = () => {
