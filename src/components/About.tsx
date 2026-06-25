@@ -1,5 +1,5 @@
 import { useScrollFadeIn } from "@/hooks/useScrollFadeIn";
-import profilePhoto from "@/assets/profile-photo.png";
+import profilePhotoAsset from "@/assets/profile-photo.png.asset.json";
 
 const About = () => {
   const { ref, isVisible } = useScrollFadeIn();
@@ -28,7 +28,7 @@ const About = () => {
           <div className="flex-shrink-0 md:w-72">
             <div className="h-full rounded-2xl overflow-hidden border border-border relative group shadow-[0_8px_40px_-12px_rgba(0,0,0,0.08)]">
               <img
-                src={profilePhoto}
+                src={profilePhotoAsset.url}
                  loading="lazy"
                 className="w-full h-full object-cover object-top transition-transform duration-700 ease-in-out group-hover:scale-[1.03]"
               />
