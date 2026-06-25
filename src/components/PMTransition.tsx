@@ -1,7 +1,7 @@
 import { useScrollFadeIn } from "@/hooks/useScrollFadeIn";
-import panelFirefighter from "@/assets/panel-firefighter.jpg";
-import panelAnalyst from "@/assets/panel-analyst.jpg";
-import panelBuilder from "@/assets/panel-builder.jpg";
+import panelFirefighter from "@/assets/panel-firefighter.webp";
+import panelAnalyst from "@/assets/panel-analyst.webp";
+import panelBuilder from "@/assets/panel-builder.webp";
 
 const panels = [
   {
