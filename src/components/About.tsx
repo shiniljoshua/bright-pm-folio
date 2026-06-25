@@ -1,5 +1,5 @@
 import { useScrollFadeIn } from "@/hooks/useScrollFadeIn";
-import profilePhoto from "@/assets/profile-photo.png";
+import profilePhotoAsset from "@/assets/profile-photo.png.asset.json";
 
 const About = () => {
   const { ref, isVisible } = useScrollFadeIn();
